@@ -1,0 +1,309 @@
+{
+  "form_id": "cdr_informant",
+  "name": "临床痴呆评定量表（CDR）· 知情者访谈卷",
+  "version": 1,
+  "respondent_type": "informant",
+  "source": "《5.CDR.pdf》p1-p4：询问知情者（记忆、定向、判断与解决问题、社会活动、家务与爱好、个人生活自理）。访谈条目不计分，计分见 cdr_rating",
+  "items": [
+    {
+      "item_id": "inf_mem_1",
+      "text": "他/她有记忆或思维的问题吗？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_mem_2",
+      "text": "他/她能回忆起最近发生的事情吗？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_mem_3",
+      "text": "他/她能记住短的购物清单吗？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_mem_4",
+      "text": "在过去的一年中他/她记忆力有减退吗？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_ori_1",
+      "text": "他/她是否经常准确知道当月的日期、月份、年份、星期几？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_ori_2",
+      "text": "在熟悉的街区，他/她是否能找到自己想去的地方？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_jud_1",
+      "text": "评定他/她解决问题的能力",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "和以前一样好",
+          "score": 0
+        },
+        {
+          "label": "不如以前好",
+          "score": 1
+        },
+        {
+          "label": "一般",
+          "score": 2
+        },
+        {
+          "label": "差",
+          "score": 3
+        },
+        {
+          "label": "根本没有能力",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "item_id": "inf_jud_2",
+      "text": "评定他/她处理少量钱财的能力",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "没有丧失",
+          "score": 0
+        },
+        {
+          "label": "有些丧失",
+          "score": 1
+        },
+        {
+          "label": "严重丧失",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "item_id": "inf_soc_1",
+      "text": "他/她仍在工作吗？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_soc_2",
+      "text": "他/她能独立购买需要的东西吗？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_soc_3",
+      "text": "他/她在家庭以外能独立地进行活动吗？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_hom_1",
+      "text": "患者做家务的能力",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "没有丧失",
+          "score": 0
+        },
+        {
+          "label": "部分丧失",
+          "score": 0.5
+        },
+        {
+          "label": "严重丧失",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "inf_hom_2",
+      "text": "从事家务与业余爱好能力的总体评定",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "日常活动功能正常",
+          "score": 0
+        },
+        {
+          "label": "达不到既往水平",
+          "score": 1
+        },
+        {
+          "label": "能独立完成某些活动",
+          "score": 2
+        },
+        {
+          "label": "仅能从事有限活动",
+          "score": 3
+        },
+        {
+          "label": "缺乏有意义的功能",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "item_id": "inf_self_1",
+      "text": "穿衣能力（0 独立完成 / 1 有时系错扣子 / 2 顺序错误 / 3 不能穿衣）",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "0",
+          "score": 0
+        },
+        {
+          "label": "1",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "item_id": "inf_self_2",
+      "text": "吃饭能力（0 干净 / 1 零乱 / 2 只能吃简单固体食物 / 3 完全依赖喂食）",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "0",
+          "score": 0
+        },
+        {
+          "label": "1",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "item_id": "inf_note",
+      "text": "访谈记录与补充说明",
+      "type": "text_note",
+      "scored": false
+    }
+  ],
+  "scoring": {
+    "mode": "none",
+    "version": 1,
+    "rules": [],
+    "metrics": []
+  }
+}

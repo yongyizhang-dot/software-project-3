@@ -1,0 +1,445 @@
+{
+  "form_id": "moca_b",
+  "name": "蒙特利尔认知评估基础量表中文版（MoCA-B）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《4.最新量表操作说明修订版》p9-12（分项计分与节点）；《1_AD临床前期SCD筛查量表》p30（全表）。异常值：小于等于节点",
+  "items": [
+    {
+      "item_id": "exec_connect",
+      "text": "执行功能：数字—点交替连线，完全按顺序连完",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "recall_immediate",
+      "text": "即刻回忆 5 个词（桃花/萝卜/沙发/蓝色/筷子）——回忆不计分",
+      "type": "text_note",
+      "scored": false
+    },
+    {
+      "item_id": "fluency",
+      "text": "词语流畅性：1 分钟内说出水果名称的个数",
+      "type": "number",
+      "scored": false,
+      "timer_seconds": 60
+    },
+    {
+      "item_id": "orient_time",
+      "text": "定向：现在几点钟（误差 2 小时以内算正确）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "orient_year",
+      "text": "定向：哪一年",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "orient_month",
+      "text": "定向：哪一月",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "orient_weekday",
+      "text": "定向：星期几（必须精确）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "orient_place",
+      "text": "定向：什么地方（医院/诊所/办公室名称）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "orient_city",
+      "text": "定向：哪个城市",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "calc_pay",
+      "text": "计算：用 1 元、5 元、10 元付 13 元，正确付款方式个数（0-3）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "abs_train",
+      "text": "抽象：火车和轮船属于什么类别",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "abs_drum",
+      "text": "抽象：锣鼓和笛子属于什么类别",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "abs_direction",
+      "text": "抽象：南方和北方属于什么类别",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "recall_delayed",
+      "text": "延迟回忆：自由回忆正确的词数（0-5，线索提示不计分）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "visuo_count",
+      "text": "视知觉：60 秒内找出重叠图形中的物品个数",
+      "type": "number",
+      "scored": false,
+      "timer_seconds": 60
+    },
+    {
+      "item_id": "naming_zebra",
+      "text": "命名：斑马（马/驴不得分）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "naming_peacock",
+      "text": "命名：孔雀（鸟不得分）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "naming_tiger",
+      "text": "命名：老虎（猎豹/美洲豹/黑虎不得分）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "naming_butterfly",
+      "text": "命名：蝴蝶（昆虫不得分）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "att1_errors",
+      "text": "注意（白底）：只读圆形中数字，记录错误个数",
+      "type": "number",
+      "scored": false
+    },
+    {
+      "item_id": "att2_errors",
+      "text": "注意（黑底）：读圆形和正方形中数字，记录错误个数",
+      "type": "number",
+      "scored": false
+    }
+  ],
+  "scoring": {
+    "mode": "composite",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "sum_orient",
+        "type": "sum",
+        "inputs": [
+          "orient_time",
+          "orient_year",
+          "orient_month",
+          "orient_weekday",
+          "orient_place",
+          "orient_city"
+        ]
+      },
+      {
+        "rule_id": "sum_abs",
+        "type": "sum",
+        "inputs": [
+          "abs_train",
+          "abs_drum",
+          "abs_direction"
+        ]
+      },
+      {
+        "rule_id": "sum_naming",
+        "type": "sum",
+        "inputs": [
+          "naming_zebra",
+          "naming_peacock",
+          "naming_tiger",
+          "naming_butterfly"
+        ]
+      },
+      {
+        "rule_id": "band_fluency",
+        "type": "band",
+        "input": "fluency",
+        "bands": [
+          {
+            "max": 7,
+            "score": 0
+          },
+          {
+            "max": 12,
+            "score": 1
+          },
+          {
+            "max": null,
+            "score": 2
+          }
+        ]
+      },
+      {
+        "rule_id": "band_visuo",
+        "type": "band",
+        "input": "visuo_count",
+        "bands": [
+          {
+            "max": 3,
+            "score": 0
+          },
+          {
+            "max": 5,
+            "score": 1
+          },
+          {
+            "max": 8,
+            "score": 2
+          },
+          {
+            "max": null,
+            "score": 3
+          }
+        ]
+      },
+      {
+        "rule_id": "band_att1",
+        "type": "band",
+        "input": "att1_errors",
+        "bands": [
+          {
+            "max": 1,
+            "score": 1
+          },
+          {
+            "max": null,
+            "score": 0
+          }
+        ]
+      },
+      {
+        "rule_id": "band_att2",
+        "type": "band",
+        "input": "att2_errors",
+        "bands": [
+          {
+            "max": 2,
+            "score": 2
+          },
+          {
+            "max": 3,
+            "score": 1
+          },
+          {
+            "max": null,
+            "score": 0
+          }
+        ]
+      },
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "exec_connect",
+          "band_fluency",
+          "sum_orient",
+          "calc_pay",
+          "sum_abs",
+          "recall_delayed",
+          "band_visuo",
+          "sum_naming",
+          "band_att1",
+          "band_att2"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "MoCA-B 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "edu_level",
+      "bands": [
+        {
+          "level": "文盲",
+          "label": "文盲",
+          "node": 19,
+          "rule": "le"
+        },
+        {
+          "level": "小学",
+          "label": "小学",
+          "node": 19,
+          "rule": "le"
+        },
+        {
+          "level": "中学",
+          "label": "中学",
+          "node": 22,
+          "rule": "le"
+        },
+        {
+          "level": "大学",
+          "label": "大学",
+          "node": 24,
+          "rule": "le"
+        }
+      ]
+    }
+  }
+}

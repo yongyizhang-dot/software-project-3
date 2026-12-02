@@ -1,0 +1,253 @@
+{
+  "form_id": "cdr_rating",
+  "name": "临床痴呆评定量表（CDR）· 医生评分卷",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《5.CDR.pdf》p7-p8：6 个功能域各 0/0.5/1/2/3；整体评分（记忆为主项、其余 5 项为次要项，含就近联合原则）；CDR-SB=6 域之和",
+  "items": [
+    {
+      "item_id": "mem",
+      "text": "记忆（CDR=0 无缺损 … CDR=3 严重记忆丧失）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 健康",
+          "score": 0
+        },
+        {
+          "label": "0.5 可疑",
+          "score": 0.5
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori",
+      "text": "定向力",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 健康",
+          "score": 0
+        },
+        {
+          "label": "0.5 可疑",
+          "score": 0.5
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "jud",
+      "text": "判断与解决问题的能力",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 健康",
+          "score": 0
+        },
+        {
+          "label": "0.5 可疑",
+          "score": 0.5
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "soc",
+      "text": "社会事务",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 健康",
+          "score": 0
+        },
+        {
+          "label": "0.5 可疑",
+          "score": 0.5
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "hom",
+      "text": "家务与业余爱好",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 健康",
+          "score": 0
+        },
+        {
+          "label": "0.5 可疑",
+          "score": 0.5
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "self",
+      "text": "个人自理能力",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 健康",
+          "score": 0
+        },
+        {
+          "label": "0.5 可疑",
+          "score": 0.5
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "cdr_global",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "global",
+        "type": "formula",
+        "fn": "cdr.global",
+        "inputs": [
+          "mem",
+          "ori",
+          "jud",
+          "soc",
+          "hom",
+          "self"
+        ]
+      },
+      {
+        "rule_id": "sb",
+        "type": "sum",
+        "inputs": [
+          "mem",
+          "ori",
+          "jud",
+          "soc",
+          "hom",
+          "self"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "global",
+        "label": "整体 CDR（global CDR）",
+        "rule_id": "global",
+        "primary": true
+      },
+      {
+        "key": "sb",
+        "label": "CDR-SB（各域总和）",
+        "rule_id": "sb",
+        "unit": "分"
+      }
+    ],
+    "cutoff": {
+      "metric": "global",
+      "by": "total",
+      "bands": [
+        {
+          "min": 0,
+          "max": 0,
+          "ref": "健康（CDR=0）"
+        },
+        {
+          "min": 0.5,
+          "max": 0.5,
+          "ref": "可疑痴呆（CDR=0.5）"
+        },
+        {
+          "min": 1,
+          "max": 1,
+          "ref": "轻度痴呆（CDR=1）"
+        },
+        {
+          "min": 2,
+          "max": 2,
+          "ref": "中度痴呆（CDR=2）"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "ref": "重度痴呆（CDR=3）"
+        }
+      ]
+    }
+  }
+}

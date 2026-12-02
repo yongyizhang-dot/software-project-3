@@ -1,0 +1,567 @@
+{
+  "form_id": "mmse",
+  "name": "简易精神状态检查（MMSE）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《4.最新量表操作说明修订版》p2-3；《1_AD临床前期SCD筛查量表》p14-15。节点：文盲 17、1-6 年 20、>6 年 24",
+  "items": [
+    {
+      "item_id": "ori_year",
+      "text": "今年是哪一年？",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori_season",
+      "text": "现在是什么季节？",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori_month",
+      "text": "现在是几月份？",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori_day",
+      "text": "今天是几号？",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori_weekday",
+      "text": "今天是星期几？",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori_city",
+      "text": "我们现在在哪个城市？",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori_district",
+      "text": "我们现在在哪个城区？",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori_street",
+      "text": "我们现在在哪条街道？（单位附近的街道均算正确）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori_floor",
+      "text": "我们现在在第几层楼？",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "ori_place",
+      "text": "我们现在在什么地方？",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "mem_ball",
+      "text": "即刻回忆：皮球",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "mem_flag",
+      "text": "即刻回忆：国旗",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "mem_tree",
+      "text": "即刻回忆：树木",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "calc_93",
+      "text": "100 - 7 = ?（连续减 7，第 1 个答案）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "calc_86",
+      "text": "93 - 7 = ?（第 2 个答案）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "calc_79",
+      "text": "86 - 7 = ?（第 3 个答案）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "calc_72",
+      "text": "79 - 7 = ?（第 4 个答案）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "calc_65",
+      "text": "72 - 7 = ?（第 5 个答案）",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "rec_ball",
+      "text": "短时回忆：皮球",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "rec_flag",
+      "text": "短时回忆：国旗",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "rec_tree",
+      "text": "短时回忆：树木",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "naming_watch",
+      "text": "命名：手表",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "naming_pencil",
+      "text": "命名：铅笔",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "repeat_sentence",
+      "text": "复述：大家齐心协力拉紧绳",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "read_close_eyes",
+      "text": "阅读并执行：请闭上您的眼睛",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "cmd_paper",
+      "text": "三步命令：右手拿纸",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "cmd_fold",
+      "text": "三步命令：双手对折",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "cmd_lap",
+      "text": "三步命令：放到左腿上",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "write_sentence",
+      "text": "书写：写一个完整的句子",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "draw_pentagons",
+      "text": "画图：照画两个五边形交叉",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "ori_year",
+          "ori_season",
+          "ori_month",
+          "ori_day",
+          "ori_weekday",
+          "ori_city",
+          "ori_district",
+          "ori_street",
+          "ori_floor",
+          "ori_place",
+          "mem_ball",
+          "mem_flag",
+          "mem_tree",
+          "calc_93",
+          "calc_86",
+          "calc_79",
+          "calc_72",
+          "calc_65",
+          "rec_ball",
+          "rec_flag",
+          "rec_tree",
+          "naming_watch",
+          "naming_pencil",
+          "repeat_sentence",
+          "read_close_eyes",
+          "cmd_paper",
+          "cmd_fold",
+          "cmd_lap",
+          "write_sentence",
+          "draw_pentagons"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "MMSE 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "education_years",
+      "bands": [
+        {
+          "min": 0,
+          "max": 0,
+          "label": "文盲",
+          "node": 17,
+          "rule": "le"
+        },
+        {
+          "min": 1,
+          "max": 6,
+          "label": "小学（1-6 年）",
+          "node": 20,
+          "rule": "le"
+        },
+        {
+          "min": 7,
+          "max": null,
+          "label": "中学及以上（>6 年）",
+          "node": 24,
+          "rule": "le"
+        }
+      ]
+    }
+  }
+}

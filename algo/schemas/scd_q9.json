@@ -1,0 +1,195 @@
+{
+  "form_id": "scd_q9",
+  "name": "主观认知下降自评表（SCD-Q9）",
+  "version": 1,
+  "respondent_type": "self",
+  "source": "《1_AD临床前期SCD筛查量表》p7；计分原文：是=1/否=0；经常=1/偶尔=0.5/从未=0；最后得分=总分",
+  "items": [
+    {
+      "item_id": "q1",
+      "text": "你认为自己有记忆问题吗？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q2",
+      "text": "你回忆 3-5 天前的对话有困难吗？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q3",
+      "text": "你觉得自己近两年有记忆问题吗？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q4",
+      "text": "下列问题经常发生吗：忘记对个人来说重要的日期（如生日等）",
+      "type": "single",
+      "options": [
+        {
+          "label": "经常",
+          "score": 1
+        },
+        {
+          "label": "偶尔",
+          "score": 0.5
+        },
+        {
+          "label": "从未",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5",
+      "text": "下列问题经常发生吗：忘记常用号码",
+      "type": "single",
+      "options": [
+        {
+          "label": "经常",
+          "score": 1
+        },
+        {
+          "label": "偶尔",
+          "score": 0.5
+        },
+        {
+          "label": "从未",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q6",
+      "text": "总的来说，你是否认为自己对要做的事或要说的话容易忘记？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q7",
+      "text": "下列问题经常发生吗：到了商店忘记要买什么",
+      "type": "single",
+      "options": [
+        {
+          "label": "经常",
+          "score": 1
+        },
+        {
+          "label": "偶尔",
+          "score": 0.5
+        },
+        {
+          "label": "从未",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q8",
+      "text": "你认为自己的记忆力比 5 年前要差吗？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q9",
+      "text": "你认为自己越来越记不住东西放哪儿了吗？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8",
+          "q9"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "SCD-Q9 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ]
+  }
+}

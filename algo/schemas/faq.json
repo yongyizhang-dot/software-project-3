@@ -1,0 +1,312 @@
+{
+  "form_id": "faq",
+  "name": "功能活动问卷（FAQ）",
+  "version": 1,
+  "respondent_type": "informant",
+  "source": "《4.最新量表操作说明修订版》p6-7。界值：MCI≥9；SCD 参考范围 6-8。NA=该项目不适合或老人从来不做",
+  "items": [
+    {
+      "item_id": "q1",
+      "text": "使用电话或手机",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "q2",
+      "text": "整理家庭物品井井有条、不凌乱",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "q3",
+      "text": "自行购物（如购买衣服、食品及家庭用品）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "q4",
+      "text": "参加需技巧性的游戏或活动（打扑克、下棋、打麻将、绘画、摄影、集邮、书法、木工）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "q5",
+      "text": "使用各种电器（电视、空调、微波炉、电饭煲）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "q6",
+      "text": "准备和烧一顿饭菜",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "q7",
+      "text": "关心和了解新鲜事物",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "q8",
+      "text": "持续一小时以上注意力集中地看电视或小说，或收听收音机并能理解、评论或讨论其内容",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "q9",
+      "text": "记得重要的时间点（如领退休金日期、按时服药、领送幼儿等）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "q10",
+      "text": "独自外出活动或走亲访友（相当于三站公共车辆的距离）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 没有任何困难，能独立完成，不需他人帮助",
+          "score": 0
+        },
+        {
+          "label": "1 有些困难，需要他人指导或监督",
+          "score": 1
+        },
+        {
+          "label": "2 需要帮助才能完成，部分依赖",
+          "score": 2
+        },
+        {
+          "label": "3 本人无法完成，或完全由他人代替完成",
+          "score": 3
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8",
+          "q9",
+          "q10"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "FAQ 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "total",
+      "when_na": "reference_only",
+      "bands": [
+        {
+          "min": 0,
+          "max": 5,
+          "ref": "0-5：手册未给出该区间的分级"
+        },
+        {
+          "min": 6,
+          "max": 8,
+          "ref": "6-8：SCD 参考范围"
+        },
+        {
+          "min": 9,
+          "max": null,
+          "ref": "≥9：提示 MCI（FAQ 界值）"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,608 @@
+{
+  "form_id": "psqi",
+  "name": "匹茨堡睡眠质量指数（PSQI）",
+  "version": 1,
+  "respondent_type": "self",
+  "source": "《4.最新量表操作说明修订版》p8-9：18 个计分条目组成 7 个成分，各 0-3 分，总分 0-21；等级 0-5 很好 / 6-10 还行 / 11-15 一般 / 16-21 很差",
+  "items": [
+    {
+      "item_id": "q1",
+      "text": "近一个月，您通常上床睡觉的时间是（时:分）",
+      "type": "time",
+      "required": true
+    },
+    {
+      "item_id": "q2",
+      "text": "近一个月，您每晚通常需要多少分钟才能入睡",
+      "type": "number",
+      "required": true
+    },
+    {
+      "item_id": "q3",
+      "text": "近一个月，您通常起床的时间是（时:分）",
+      "type": "time",
+      "required": true
+    },
+    {
+      "item_id": "q4",
+      "text": "近一个月，您每夜实际睡眠时长（小时，可填小数）",
+      "type": "number",
+      "required": true
+    },
+    {
+      "item_id": "q5a",
+      "text": "近一个月，因入睡困难（不能在 30 分钟内入睡）影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5b",
+      "text": "近一个月，因夜间易醒或早醒影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5c",
+      "text": "近一个月，因夜间去厕所影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5d",
+      "text": "近一个月，因呼吸不畅影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5e",
+      "text": "近一个月，因咳嗽或鼾声高影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5f",
+      "text": "近一个月，因感觉冷影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5g",
+      "text": "近一个月，因感觉热影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5h",
+      "text": "近一个月，因做恶梦影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5i",
+      "text": "近一个月，因疼痛不适影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q5j",
+      "text": "近一个月，因其它原因影响睡眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q6",
+      "text": "近一个月，您对自己的睡眠质量总体评价",
+      "type": "single",
+      "options": [
+        {
+          "label": "很好",
+          "score": 0
+        },
+        {
+          "label": "较好",
+          "score": 1
+        },
+        {
+          "label": "较差",
+          "score": 2
+        },
+        {
+          "label": "很差",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q7",
+      "text": "近一个月，您用药物催眠的情况",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q8",
+      "text": "近一个月，您在开车、吃饭或参加社会活动时难以保持清醒的情况",
+      "type": "single",
+      "options": [
+        {
+          "label": "无",
+          "score": 0
+        },
+        {
+          "label": "小于 1 次/周",
+          "score": 1
+        },
+        {
+          "label": "1-2 次/周",
+          "score": 2
+        },
+        {
+          "label": "3 次及以上/周",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q9",
+      "text": "近一个月，您做事情感到精力不足的情况",
+      "type": "single",
+      "options": [
+        {
+          "label": "没有",
+          "score": 0
+        },
+        {
+          "label": "偶尔有",
+          "score": 1
+        },
+        {
+          "label": "有时有",
+          "score": 2
+        },
+        {
+          "label": "经常有",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "q10",
+      "text": "同床或同室室友的情况（不参与计分）",
+      "type": "text_note",
+      "scored": false
+    }
+  ],
+  "scoring": {
+    "mode": "composite",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "b_q2",
+        "type": "band",
+        "input": "q2",
+        "bands": [
+          {
+            "max": 15,
+            "score": 0
+          },
+          {
+            "max": 30,
+            "score": 1
+          },
+          {
+            "max": 60,
+            "score": 2
+          },
+          {
+            "max": null,
+            "score": 3
+          }
+        ]
+      },
+      {
+        "rule_id": "sum_b_parts",
+        "type": "sum",
+        "inputs": [
+          "b_q2",
+          "q5a"
+        ]
+      },
+      {
+        "rule_id": "band_b",
+        "type": "band",
+        "input": "sum_b_parts",
+        "bands": [
+          {
+            "max": 0,
+            "score": 0
+          },
+          {
+            "max": 2,
+            "score": 1
+          },
+          {
+            "max": 4,
+            "score": 2
+          },
+          {
+            "max": null,
+            "score": 3
+          }
+        ]
+      },
+      {
+        "rule_id": "band_c",
+        "type": "band",
+        "input": "q4",
+        "bands": [
+          {
+            "max": 5,
+            "score": 3
+          },
+          {
+            "max": 6,
+            "score": 2
+          },
+          {
+            "max": 7,
+            "score": 1
+          },
+          {
+            "max": null,
+            "score": 0
+          }
+        ]
+      },
+      {
+        "rule_id": "eff",
+        "type": "formula",
+        "fn": "psqi.sleep_efficiency",
+        "inputs": [
+          "q1",
+          "q3",
+          "q4"
+        ]
+      },
+      {
+        "rule_id": "band_d",
+        "type": "band",
+        "input": "eff",
+        "bands": [
+          {
+            "max": 64,
+            "score": 3
+          },
+          {
+            "max": 74,
+            "score": 2
+          },
+          {
+            "max": 85,
+            "score": 1
+          },
+          {
+            "max": null,
+            "score": 0
+          }
+        ]
+      },
+      {
+        "rule_id": "sum_5b_5j",
+        "type": "sum",
+        "inputs": [
+          "q5b",
+          "q5c",
+          "q5d",
+          "q5e",
+          "q5f",
+          "q5g",
+          "q5h",
+          "q5i",
+          "q5j"
+        ]
+      },
+      {
+        "rule_id": "band_e",
+        "type": "band",
+        "input": "sum_5b_5j",
+        "bands": [
+          {
+            "max": 0,
+            "score": 0
+          },
+          {
+            "max": 9,
+            "score": 1
+          },
+          {
+            "max": 18,
+            "score": 2
+          },
+          {
+            "max": null,
+            "score": 3
+          }
+        ]
+      },
+      {
+        "rule_id": "sum_g_parts",
+        "type": "sum",
+        "inputs": [
+          "q8",
+          "q9"
+        ]
+      },
+      {
+        "rule_id": "band_g",
+        "type": "band",
+        "input": "sum_g_parts",
+        "bands": [
+          {
+            "max": 0,
+            "score": 0
+          },
+          {
+            "max": 2,
+            "score": 1
+          },
+          {
+            "max": 4,
+            "score": 2
+          },
+          {
+            "max": null,
+            "score": 3
+          }
+        ]
+      },
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "q6",
+          "band_b",
+          "band_c",
+          "band_d",
+          "band_e",
+          "q7",
+          "band_g"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "PSQI 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "total",
+      "bands": [
+        {
+          "min": 0,
+          "max": 5,
+          "ref": "0-5：睡眠质量很好"
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "ref": "6-10：睡眠质量还行"
+        },
+        {
+          "min": 11,
+          "max": 15,
+          "ref": "11-15：睡眠质量一般"
+        },
+        {
+          "min": 16,
+          "max": 21,
+          "ref": "16-21：睡眠质量很差"
+        }
+      ]
+    }
+  }
+}

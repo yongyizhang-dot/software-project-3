@@ -1,0 +1,15 @@
+{
+  "name": "ad-form-scoring",
+  "version": "0.3.0",
+  "private": true,
+  "description": "老年痴呆症量表输入系统 · 算法模块（计分引擎 + 六张量表配置 + 单元测试）",
+  "type": "module",
+  "scripts": {
+    "test": "node test/scoring.test.js",
+    "validate": "node tools/validate-all.js",
+    "demo": "node tools/demo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

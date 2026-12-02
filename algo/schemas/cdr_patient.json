@@ -1,0 +1,169 @@
+{
+  "form_id": "cdr_patient",
+  "name": "临床痴呆评定量表（CDR）· 受试者访谈卷",
+  "version": 1,
+  "respondent_type": "self",
+  "source": "《5.CDR.pdf》p4-p6：询问受试者（记忆、定向、判断与解决问题）。访谈条目不计分，计分见 cdr_rating",
+  "items": [
+    {
+      "item_id": "pat_mem_1",
+      "text": "你在记忆或思维方面有问题吗？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "pat_mem_2",
+      "text": "复述姓名与地址：张丹 / 北京市 / 王府井街 / 42 号（记录正确成份）",
+      "type": "text_note",
+      "scored": false
+    },
+    {
+      "item_id": "pat_mem_3",
+      "text": "请重复刚才让您记住的名称和地址（记录正确成份）",
+      "type": "text_note",
+      "scored": false
+    },
+    {
+      "item_id": "pat_ori_1",
+      "text": "今天是几号？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "pat_ori_2",
+      "text": "今天是星期几？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "pat_ori_3",
+      "text": "这个地方的名称是什么？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "pat_jud_1",
+      "text": "相似性：萝卜和菜花有什么相似之处？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "蔬菜",
+          "score": 0
+        },
+        {
+          "label": "吃的东西/生长的东西",
+          "score": 1
+        },
+        {
+          "label": "回答不切题",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "item_id": "pat_jud_2",
+      "text": "区别：河流和运河有什么不同？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "一个天然，一个人工",
+          "score": 0
+        },
+        {
+          "label": "其它答案",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "item_id": "pat_jud_3",
+      "text": "计算：1 元等于多少个 5 分？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "否",
+          "score": 0
+        },
+        {
+          "label": "是",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "item_id": "pat_jud_4",
+      "text": "判断：当你到达一个陌生的城市，你如何找到你想到达的单位？",
+      "type": "single",
+      "scored": false,
+      "options": [
+        {
+          "label": "问路/查地图/打 114",
+          "score": 0
+        },
+        {
+          "label": "其他不佳答案",
+          "score": 1
+        },
+        {
+          "label": "没有明确反应",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "item_id": "pat_note",
+      "text": "访谈记录与补充说明",
+      "type": "text_note",
+      "scored": false
+    }
+  ],
+  "scoring": {
+    "mode": "none",
+    "version": 1,
+    "rules": [],
+    "metrics": []
+  }
+}
