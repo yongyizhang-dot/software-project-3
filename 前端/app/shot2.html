@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>shot2</title>
+<style>
+  html, body { margin: 0; background: #c9ced4; }
+  iframe { border: 0; display: block; background: #fff; }
+</style>
+</head>
+<body>
+<!-- 截图辅助页（不参与构建，构建后需重新拷入 dist）：?scene=... -->
+<iframe id="seed" src="./index.html" width="390" height="600" style="display:none"></iframe>
+<iframe id="f" width="390" height="844"></iframe>
+<script>
+  const q = new URLSearchParams(location.search)
+  const scene = q.get('scene') || 'home'
+  const f = document.getElementById('f')
+  const read = (k) => JSON.parse(localStorage.getItem(k) || '[]')
+
+  function pickSubject(name) {
+    const list = read('ad:subjects').filter((s) => !s.deleted)
+    return list.find((s) => s.name === name) || list[0]
+  }
+  function pickResponse(form) {
+    const list = read('ad:responses').filter((r) => !r.deleted)
+    return list.find((r) => r.form_id === form) || list[0]
+  }
+
+  document.getElementById('seed').onload = () => {
+    setTimeout(() => {
+      const base = './index.html#/pages/'
+      let url = './index.html'
+      if (scene === 'home') url = './index.html'
+      else if (scene === 'subject') url = base + 'subject/subject?uuid=' + pickSubject('李秀兰').uuid
+      else if (scene === 'select') url = base + 'select/select?subject=' + pickSubject('李秀兰').uuid
+      else if (scene === 'form_mmse') url = base + 'form/form?subject=' + pickSubject('李秀兰').uuid + '&form=mmse'
+      else if (scene === 'form_scd') url = base + 'form/form?subject=' + pickSubject('张建国').uuid + '&form=scd_q9'
+      else if (scene === 'form_cdr') url = base + 'form/form?subject=' + pickSubject('王德明').uuid + '&form=cdr_patient&bundle=cdr'
+      else if (scene === 'result_scd') url = base + 'result/result?response=' + pickResponse('scd_q9').response_uuid
+      else if (scene === 'result_mmse') url = base + 'result/result?response=' + pickResponse('mmse').response_uuid
+      else if (scene === 'result_cdr') url = base + 'result/result?response=' + pickResponse('cdr_rating').response_uuid + '&cdr=1&subject=' + pickSubject('王德明').uuid
+      else if (scene === 'transfer') url = base + 'transfer/transfer'
+      else if (scene === 'stats') url = base + 'stats/stats'
+      f.src = url
+    }, 1200)
+  }
+</script>
+</body>
+</html>
