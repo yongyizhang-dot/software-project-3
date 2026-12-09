@@ -1,0 +1,38 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": { "navigationBarTitleText": "受试者列表" }
+    },
+    {
+      "path": "pages/subject/subject",
+      "style": { "navigationBarTitleText": "受试者档案" }
+    },
+    {
+      "path": "pages/select/select",
+      "style": { "navigationBarTitleText": "选择量表" }
+    },
+    {
+      "path": "pages/form/form",
+      "style": { "navigationBarTitleText": "量表录入", "enablePullDownRefresh": false }
+    },
+    {
+      "path": "pages/result/result",
+      "style": { "navigationBarTitleText": "结果" }
+    },
+    {
+      "path": "pages/transfer/transfer",
+      "style": { "navigationBarTitleText": "导入导出" }
+    },
+    {
+      "path": "pages/stats/stats",
+      "style": { "navigationBarTitleText": "查询与统计" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "老年痴呆症量表输入系统",
+    "navigationBarBackgroundColor": "#F7F8FA",
+    "backgroundColor": "#F2F4F7"
+  }
+}

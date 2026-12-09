@@ -1,0 +1,238 @@
+/* 全局样式：只放跨页面复用的类，页面私有样式留在各自 <style> 里 */
+:root {
+  --c-bg: #f2f4f7;
+  --c-card: #ffffff;
+  --c-line: #e4e8ed;
+  --c-line-2: #eef1f4;
+  --c-text: #1b2430;
+  --c-text-2: #5a6675;
+  --c-text-3: #98a2ae;
+  --c-primary: #17607a;
+  --c-primary-weak: #e8f1f4;
+  --c-na: #6f7883;
+  --c-na-bg: #eff1f4;
+  --c-warn: #a8621a;
+  --c-warn-bg: #fcf3e4;
+  --c-danger: #b23a2e;
+  --c-danger-bg: #fcedeb;
+  --c-ok: #1f7a54;
+  --c-ok-bg: #e8f4ee;
+}
+
+.page {
+  min-height: 100vh;
+  background: var(--c-bg);
+  padding-bottom: 96px;
+}
+
+/* ---------- 卡片 ---------- */
+.card {
+  background: var(--c-card);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 14px;
+}
+.card-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--c-text);
+  margin-bottom: 10px;
+}
+.card-title .sub {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--c-text-3);
+  margin-left: 8px;
+}
+
+/* ---------- 文字 ---------- */
+.t-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--c-text);
+}
+.t-lg {
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--c-text);
+}
+.t-md {
+  font-size: 18px;
+  color: var(--c-text);
+}
+.t-sm {
+  font-size: 15px;
+  color: var(--c-text-2);
+}
+.t-xs {
+  font-size: 13px;
+  color: var(--c-text-3);
+}
+.t-mono {
+  font-family: 'Cascadia Mono', Consolas, monospace;
+}
+
+/* ---------- 按钮 ---------- */
+.btn {
+  height: 48px;
+  line-height: 46px;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 18px;
+  border: 1px solid var(--c-line);
+  background: #fff;
+  color: var(--c-text);
+  padding: 0 18px;
+}
+.btn.primary {
+  background: var(--c-primary);
+  border-color: var(--c-primary);
+  color: #fff;
+  font-weight: 600;
+}
+.btn.ghost {
+  background: transparent;
+  border-color: var(--c-primary);
+  color: var(--c-primary);
+}
+.btn.small {
+  height: 36px;
+  line-height: 34px;
+  font-size: 15px;
+  padding: 0 12px;
+  border-radius: 8px;
+}
+.btn.block {
+  display: block;
+  width: 100%;
+}
+.btn:active {
+  opacity: 0.85;
+}
+.btn[disabled] {
+  opacity: 0.45;
+}
+
+/* ---------- 标签 ---------- */
+.tag {
+  display: inline-block;
+  font-size: 13px;
+  line-height: 20px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: var(--c-primary-weak);
+  color: var(--c-primary);
+  margin-right: 6px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.tag.gray {
+  background: #eef0f3;
+  color: var(--c-text-2);
+}
+.tag.warn {
+  background: var(--c-warn-bg);
+  color: var(--c-warn);
+}
+.tag.ok {
+  background: var(--c-ok-bg);
+  color: var(--c-ok);
+}
+.tag.danger {
+  background: var(--c-danger-bg);
+  color: var(--c-danger);
+}
+
+/* ---------- 行 ---------- */
+.row {
+  display: flex;
+  align-items: center;
+}
+.row.between {
+  justify-content: space-between;
+}
+.row.wrap {
+  flex-wrap: wrap;
+}
+.grow {
+  flex: 1;
+  min-width: 0;
+}
+.divider {
+  height: 1px;
+  background: var(--c-line-2);
+  margin: 10px 0;
+}
+.empty {
+  padding: 48px 20px;
+  text-align: center;
+  color: var(--c-text-3);
+  font-size: 16px;
+}
+
+/* ---------- 输入 ---------- */
+.field {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  border-bottom: 1px solid var(--c-line-2);
+}
+.field:last-child {
+  border-bottom: none;
+}
+.field .k {
+  width: 118px;
+  font-size: 17px;
+  color: var(--c-text-2);
+  flex-shrink: 0;
+}
+.field .v {
+  flex: 1;
+  font-size: 18px;
+  color: var(--c-text);
+}
+.field input {
+  flex: 1;
+  font-size: 18px;
+  color: var(--c-text);
+  height: 48px;
+}
+/* 整行占位：标签在上、控件在下，用于分段选项这类需要横向空间的字段 */
+.field.col {
+  display: block;
+  padding: 12px 0;
+}
+.field.col .k {
+  width: auto;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* ---------- 底栏 ---------- */
+.bottom-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fff;
+  border-top: 1px solid var(--c-line);
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+  display: flex;
+  gap: 10px;
+  z-index: 20;
+}
+
+/* ---------- 进度条 ---------- */
+.bar {
+  height: 8px;
+  border-radius: 4px;
+  background: #e8ecf0;
+  overflow: hidden;
+}
+.bar > i {
+  display: block;
+  height: 100%;
+  background: var(--c-primary);
+  border-radius: 4px;
+  transition: width 0.2s;
+}
