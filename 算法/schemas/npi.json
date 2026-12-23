@@ -1,0 +1,379 @@
+{
+  "form_id": "npi",
+  "name": "神经精神量表（NPI，12 项）",
+  "version": 1,
+  "respondent_type": "informant",
+  "source": "《4.最新量表操作说明修订版》p7：频率 A(1-4) × 严重度 B(1-3) = 单项分；照料者苦恼 0-5；由知情者完成",
+  "note": "本配置用 频率 0-4 / 严重度 0-3 / 苦恼 0-5 的数值录入；单项分 = 频率×严重度（product），总分 0-144；苦恼总分 0-60 单独输出。",
+  "items": [
+    {
+      "item_id": "f1",
+      "text": "妄想：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s1",
+      "text": "妄想：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d1",
+      "text": "妄想：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f2",
+      "text": "幻觉：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s2",
+      "text": "幻觉：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d2",
+      "text": "幻觉：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f3",
+      "text": "激越/攻击性：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s3",
+      "text": "激越/攻击性：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d3",
+      "text": "激越/攻击性：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f4",
+      "text": "抑郁/心境恶劣：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s4",
+      "text": "抑郁/心境恶劣：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d4",
+      "text": "抑郁/心境恶劣：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f5",
+      "text": "焦虑：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s5",
+      "text": "焦虑：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d5",
+      "text": "焦虑：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f6",
+      "text": "情感高涨/欣快：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s6",
+      "text": "情感高涨/欣快：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d6",
+      "text": "情感高涨/欣快：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f7",
+      "text": "情感淡漠：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s7",
+      "text": "情感淡漠：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d7",
+      "text": "情感淡漠：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f8",
+      "text": "去抑制：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s8",
+      "text": "去抑制：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d8",
+      "text": "去抑制：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f9",
+      "text": "易激惹/不稳定：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s9",
+      "text": "易激惹/不稳定：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d9",
+      "text": "易激惹/不稳定：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f10",
+      "text": "异常运动行为：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s10",
+      "text": "异常运动行为：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d10",
+      "text": "异常运动行为：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f11",
+      "text": "睡眠/夜间行为：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s11",
+      "text": "睡眠/夜间行为：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d11",
+      "text": "睡眠/夜间行为：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "f12",
+      "text": "食欲和进食障碍：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "s12",
+      "text": "食欲和进食障碍：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "d12",
+      "text": "食欲和进食障碍：照料者苦恼程度（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    }
+  ],
+  "scoring": {
+    "mode": "composite",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "prod_1",
+        "type": "product",
+        "inputs": [
+          "f1",
+          "s1"
+        ]
+      },
+      {
+        "rule_id": "prod_2",
+        "type": "product",
+        "inputs": [
+          "f2",
+          "s2"
+        ]
+      },
+      {
+        "rule_id": "prod_3",
+        "type": "product",
+        "inputs": [
+          "f3",
+          "s3"
+        ]
+      },
+      {
+        "rule_id": "prod_4",
+        "type": "product",
+        "inputs": [
+          "f4",
+          "s4"
+        ]
+      },
+      {
+        "rule_id": "prod_5",
+        "type": "product",
+        "inputs": [
+          "f5",
+          "s5"
+        ]
+      },
+      {
+        "rule_id": "prod_6",
+        "type": "product",
+        "inputs": [
+          "f6",
+          "s6"
+        ]
+      },
+      {
+        "rule_id": "prod_7",
+        "type": "product",
+        "inputs": [
+          "f7",
+          "s7"
+        ]
+      },
+      {
+        "rule_id": "prod_8",
+        "type": "product",
+        "inputs": [
+          "f8",
+          "s8"
+        ]
+      },
+      {
+        "rule_id": "prod_9",
+        "type": "product",
+        "inputs": [
+          "f9",
+          "s9"
+        ]
+      },
+      {
+        "rule_id": "prod_10",
+        "type": "product",
+        "inputs": [
+          "f10",
+          "s10"
+        ]
+      },
+      {
+        "rule_id": "prod_11",
+        "type": "product",
+        "inputs": [
+          "f11",
+          "s11"
+        ]
+      },
+      {
+        "rule_id": "prod_12",
+        "type": "product",
+        "inputs": [
+          "f12",
+          "s12"
+        ]
+      },
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "prod_1",
+          "prod_2",
+          "prod_3",
+          "prod_4",
+          "prod_5",
+          "prod_6",
+          "prod_7",
+          "prod_8",
+          "prod_9",
+          "prod_10",
+          "prod_11",
+          "prod_12"
+        ]
+      },
+      {
+        "rule_id": "distress_sum",
+        "type": "sum",
+        "inputs": [
+          "d1",
+          "d2",
+          "d3",
+          "d4",
+          "d5",
+          "d6",
+          "d7",
+          "d8",
+          "d9",
+          "d10",
+          "d11",
+          "d12"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "NPI 总分（A×B 之和）",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      },
+      {
+        "key": "distress",
+        "label": "照料者苦恼总分",
+        "rule_id": "distress_sum",
+        "unit": "分"
+      }
+    ]
+  }
+}

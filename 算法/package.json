@@ -1,15 +1,17 @@
 {
   "name": "ad-form-scoring",
-  "version": "0.4.0",
+  "version": "1.0.0",
   "private": true,
   "description": "老年痴呆症量表输入系统 · 算法模块（计分引擎 + 六张量表配置 + 接入层 + 单元测试）",
   "type": "module",
   "scripts": {
-    "test": "node test/scoring.test.js && node test/cdr-forms.test.js && node test/integration.test.js",
+    "test": "node 单元测试/scoring.test.js && node 单元测试/cdr-forms.test.js && node 单元测试/integration.test.js && node 单元测试/boundary.test.js && node 单元测试/backend-mapping.test.js && node 单元测试/examples.test.js && node 单元测试/versioning.test.js && node 单元测试/phase2.test.js",
     "validate": "node tools/validate-all.js",
     "demo": "node tools/demo.js",
     "e2e": "node tools/e2e-demo.js",
-    "build:schemas": "node tools/build-schemas-js.js"
+    "examples": "node tools/make-examples.js",
+    "build:schemas": "node tools/build-schemas-js.js",
+    "build:phase2": "node tools/build-phase2-schemas.js"
   },
   "engines": {
     "node": ">=18"

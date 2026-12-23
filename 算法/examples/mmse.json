@@ -1,0 +1,426 @@
+{
+  "exported_at": "2026-12-23T10:00:00+08:00",
+  "form_id": "mmse",
+  "description": "MMSE 样例：30 条答对 23 条；9 年教育（>6 年）节点 24 → 提示异常",
+  "subject": {
+    "edu_years": 9,
+    "edu_level": "中学"
+  },
+  "responses": [
+    {
+      "response_uuid": "demo-mmse-001",
+      "subject_uuid": "demo-subject-001",
+      "form_id": "mmse",
+      "form_version": 1,
+      "respondent_type": "clinician",
+      "status": "completed",
+      "case_key": null,
+      "answers": [
+        {
+          "item_id": "ori_year",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori_season",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori_month",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori_day",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori_weekday",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori_city",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori_district",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori_street",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori_floor",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori_place",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "mem_ball",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "mem_flag",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "mem_tree",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "calc_93",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "calc_86",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "calc_79",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "calc_72",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "calc_65",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "rec_ball",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "rec_flag",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "rec_tree",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "naming_watch",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "naming_pencil",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "repeat_sentence",
+          "value": "错误",
+          "state": "answered"
+        },
+        {
+          "item_id": "read_close_eyes",
+          "value": "错误",
+          "state": "answered"
+        },
+        {
+          "item_id": "cmd_paper",
+          "value": "错误",
+          "state": "answered"
+        },
+        {
+          "item_id": "cmd_fold",
+          "value": "错误",
+          "state": "answered"
+        },
+        {
+          "item_id": "cmd_lap",
+          "value": "错误",
+          "state": "answered"
+        },
+        {
+          "item_id": "write_sentence",
+          "value": "错误",
+          "state": "answered"
+        },
+        {
+          "item_id": "draw_pentagons",
+          "value": "错误",
+          "state": "answered"
+        }
+      ],
+      "updated_at": "2026-12-23T10:00:00+08:00"
+    }
+  ],
+  "score": {
+    "score_uuid": "cc33cb53-7bfe-4b73-a6a9-78c121bd3e50",
+    "case_key": null,
+    "form_id": "mmse",
+    "form_version": 1,
+    "scoring_version": 1,
+    "inputs": [
+      "demo-mmse-001"
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "MMSE 总分",
+        "value": 23,
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "grade": {
+      "rule_id": "mmse.cutoff",
+      "education": {
+        "years": 9,
+        "level": "中学",
+        "source": "explicit"
+      },
+      "band_label": "中学及以上（>6 年）",
+      "node": 24,
+      "abnormal": true,
+      "text": "中学及以上（>6 年）：参考节点 24（≤24 提示异常），当前 23 分，提示异常"
+    },
+    "detail": [
+      {
+        "item_id": "ori_year",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori_season",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori_month",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori_day",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori_weekday",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori_city",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori_district",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori_street",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori_floor",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori_place",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "mem_ball",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "mem_flag",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "mem_tree",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "calc_93",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "calc_86",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "calc_79",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "calc_72",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "calc_65",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "rec_ball",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "rec_flag",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "rec_tree",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "naming_watch",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "naming_pencil",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "repeat_sentence",
+        "raw": "错误",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "read_close_eyes",
+        "raw": "错误",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "cmd_paper",
+        "raw": "错误",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "cmd_fold",
+        "raw": "错误",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "cmd_lap",
+        "raw": "错误",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "write_sentence",
+        "raw": "错误",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "draw_pentagons",
+        "raw": "错误",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "value": 23,
+        "state": "computed"
+      }
+    ],
+    "na_count": 0,
+    "skipped_count": 0,
+    "evaluable_count": 30,
+    "computed_at": "2026-12-23T08:12:47.011Z"
+  }
+}

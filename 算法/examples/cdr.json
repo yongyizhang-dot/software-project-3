@@ -1,0 +1,595 @@
+{
+  "exported_at": "2026-12-23T10:00:00+08:00",
+  "form_id": "cdr_rating",
+  "description": "CDR 样例：知情者卷（55 条）+ 受试者卷（29 条）+ 医生评分卷（6 域：mem 1 / ori 1 / jud 1 / soc 0 / hom 1 / self 1）→ global CDR=1、CDR-SB=5、轻度痴呆",
+  "subject": {
+    "edu_years": 9
+  },
+  "responses": [
+    {
+      "response_uuid": "demo-cdr-inf-001",
+      "subject_uuid": "demo-subject-001",
+      "form_id": "cdr_informant",
+      "form_version": 2,
+      "respondent_type": "informant",
+      "status": "completed",
+      "case_key": "demo-subject-001:cdr:2026-12-23",
+      "answers": [
+        {
+          "item_id": "b1_1",
+          "value": "是",
+          "state": "answered"
+        },
+        {
+          "item_id": "b1_1a",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_2",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_3",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_4",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_5",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_6",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_7",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_8",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_9",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_10",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_11",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_12",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_13",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_14",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_15",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b1_16",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b2_1",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b2_2",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b2_3",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b2_4",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b2_5",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b2_6",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b2_7",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b2_8",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b3_1",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b3_2",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b3_3",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b3_4",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b3_5",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b3_6",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_1",
+          "value": "否",
+          "state": "answered"
+        },
+        {
+          "item_id": "b4_2",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_3",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_4",
+          "value": "否",
+          "state": "answered"
+        },
+        {
+          "item_id": "b4_5",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_6",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_7",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_8",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_9",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_10",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_11",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b4_12",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b5_1a",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b5_1b",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b5_2a",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b5_2b",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b5_3",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b5_4",
+          "value": "部分丧失",
+          "state": "answered"
+        },
+        {
+          "item_id": "b5_5",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b6_1",
+          "value": "1 有时系错扣子等",
+          "state": "answered"
+        },
+        {
+          "item_id": "b6_2",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b6_3",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b6_4",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "b6_note",
+          "value": null,
+          "state": "skipped"
+        }
+      ],
+      "updated_at": "2026-12-23T10:00:00+08:00"
+    },
+    {
+      "response_uuid": "demo-cdr-pat-001",
+      "subject_uuid": "demo-subject-001",
+      "form_id": "cdr_patient",
+      "form_version": 2,
+      "respondent_type": "self",
+      "status": "completed",
+      "case_key": "demo-subject-001:cdr:2026-12-23",
+      "answers": [
+        {
+          "item_id": "a1_1",
+          "value": "是",
+          "state": "answered"
+        },
+        {
+          "item_id": "a1_2",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a1_3",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a1_4",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a1_5",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a1_6",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a1_7",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a1_8",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a1_9",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a1_10",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a1_11",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a2_1",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "a2_2",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a2_3",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a2_4",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "a2_5",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a2_6",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a2_7",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a2_8",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a3_1",
+          "value": "0 蔬菜",
+          "state": "answered"
+        },
+        {
+          "item_id": "a3_2",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a3_3",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a3_4",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a3_5",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a3_6",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a3_7",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a3_8",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a3_9",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "a3_note",
+          "value": null,
+          "state": "skipped"
+        }
+      ],
+      "updated_at": "2026-12-23T10:00:00+08:00"
+    },
+    {
+      "response_uuid": "demo-cdr-rate-001",
+      "subject_uuid": "demo-subject-001",
+      "form_id": "cdr_rating",
+      "form_version": 1,
+      "respondent_type": "clinician",
+      "status": "completed",
+      "case_key": "demo-subject-001:cdr:2026-12-23",
+      "answers": [
+        {
+          "item_id": "mem",
+          "value": "1 轻度",
+          "state": "answered"
+        },
+        {
+          "item_id": "ori",
+          "value": "1 轻度",
+          "state": "answered"
+        },
+        {
+          "item_id": "jud",
+          "value": "1 轻度",
+          "state": "answered"
+        },
+        {
+          "item_id": "soc",
+          "value": "0 健康",
+          "state": "answered"
+        },
+        {
+          "item_id": "hom",
+          "value": "1 轻度",
+          "state": "answered"
+        },
+        {
+          "item_id": "self",
+          "value": "1 轻度",
+          "state": "answered"
+        }
+      ],
+      "updated_at": "2026-12-23T10:00:00+08:00"
+    }
+  ],
+  "score": {
+    "score_uuid": "e4158b54-6d84-4768-9a0f-7711b3d9f771",
+    "case_key": "demo-subject-001:cdr:2026-12-23",
+    "form_id": "cdr_rating",
+    "form_version": 1,
+    "scoring_version": 1,
+    "inputs": [
+      "demo-cdr-inf-001",
+      "demo-cdr-pat-001",
+      "demo-cdr-rate-001"
+    ],
+    "metrics": [
+      {
+        "key": "global",
+        "label": "整体 CDR（global CDR）",
+        "value": 1,
+        "unit": "",
+        "primary": true
+      },
+      {
+        "key": "sb",
+        "label": "CDR-SB（各域总和）",
+        "value": 5,
+        "unit": "分",
+        "primary": false
+      }
+    ],
+    "grade": {
+      "rule_id": "cdr_rating.cutoff",
+      "education": {
+        "years": 9,
+        "level": "中学",
+        "source": "derived"
+      },
+      "band_label": null,
+      "abnormal": null,
+      "text": "轻度痴呆（CDR=1）"
+    },
+    "detail": [
+      {
+        "item_id": "mem",
+        "raw": "1 轻度",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "ori",
+        "raw": "1 轻度",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "jud",
+        "raw": "1 轻度",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "soc",
+        "raw": "0 健康",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "hom",
+        "raw": "1 轻度",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "self",
+        "raw": "1 轻度",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "rule_id": "global",
+        "type": "formula",
+        "value": 1,
+        "state": "computed"
+      },
+      {
+        "rule_id": "sb",
+        "type": "sum",
+        "value": 5,
+        "state": "computed"
+      }
+    ],
+    "na_count": 0,
+    "skipped_count": 0,
+    "evaluable_count": 6,
+    "computed_at": "2026-12-23T08:12:47.013Z"
+  }
+}

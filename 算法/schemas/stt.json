@@ -1,0 +1,69 @@
+{
+  "form_id": "stt",
+  "name": "形状连线测验（STT-A / STT-B）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《4.最新量表操作说明修订版》p4-5：记录总耗时（秒），练习不计分；节点（≥为异常）：A 50-59 岁 70 / 60-69 岁 80 / 70-79 岁 100 秒；B 180 / 200 / 240 秒",
+  "note": "本配置只输出 A/B 耗时指标；按年龄节点的判定需按年龄分档（当前引擎 cutoff 仅支持单一指标，故不配置 cutoff，节点见 source）",
+  "items": [
+    {
+      "item_id": "stt_a_practice",
+      "text": "STT-A 练习题耗时（秒，不计分）",
+      "type": "number",
+      "scored": false
+    },
+    {
+      "item_id": "stt_a_time",
+      "text": "STT-A 测验题耗时（秒）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "stt_b_practice",
+      "text": "STT-B 练习题耗时（秒，不计分）",
+      "type": "number",
+      "scored": false
+    },
+    {
+      "item_id": "stt_b_time",
+      "text": "STT-B 测验题耗时（秒）",
+      "type": "number",
+      "score_mode": "value"
+    }
+  ],
+  "scoring": {
+    "mode": "composite",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "a_time",
+        "type": "sum",
+        "inputs": [
+          "stt_a_time"
+        ]
+      },
+      {
+        "rule_id": "b_time",
+        "type": "sum",
+        "inputs": [
+          "stt_b_time"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "stt_a",
+        "label": "STT-A 耗时",
+        "rule_id": "a_time",
+        "unit": "秒",
+        "primary": true
+      },
+      {
+        "key": "stt_b",
+        "label": "STT-B 耗时",
+        "rule_id": "b_time",
+        "unit": "秒"
+      }
+    ]
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "exported_at": "2026-12-23T10:00:00+08:00",
+  "form_id": "moca_b",
+  "description": "MoCA-B 样例：总分 24；中学档节点 22 → 未提示异常",
+  "subject": {
+    "edu_years": 9,
+    "edu_level": "中学"
+  },
+  "responses": [
+    {
+      "response_uuid": "demo-moca-001",
+      "subject_uuid": "demo-subject-001",
+      "form_id": "moca_b",
+      "form_version": 1,
+      "respondent_type": "clinician",
+      "status": "completed",
+      "case_key": null,
+      "answers": [
+        {
+          "item_id": "exec_connect",
+          "value": "错误",
+          "state": "answered"
+        },
+        {
+          "item_id": "recall_immediate",
+          "value": null,
+          "state": "skipped"
+        },
+        {
+          "item_id": "fluency",
+          "value": 2,
+          "state": "answered"
+        },
+        {
+          "item_id": "orient_time",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "orient_year",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "orient_month",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "orient_weekday",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "orient_place",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "orient_city",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "calc_pay",
+          "value": 3,
+          "state": "answered"
+        },
+        {
+          "item_id": "abs_train",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "abs_drum",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "abs_direction",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "recall_delayed",
+          "value": 5,
+          "state": "answered"
+        },
+        {
+          "item_id": "visuo_count",
+          "value": 10,
+          "state": "answered"
+        },
+        {
+          "item_id": "naming_zebra",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "naming_peacock",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "naming_tiger",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "naming_butterfly",
+          "value": "正确",
+          "state": "answered"
+        },
+        {
+          "item_id": "att1_errors",
+          "value": 2,
+          "state": "answered"
+        },
+        {
+          "item_id": "att2_errors",
+          "value": 4,
+          "state": "answered"
+        }
+      ],
+      "updated_at": "2026-12-23T10:00:00+08:00"
+    }
+  ],
+  "score": {
+    "score_uuid": "2f59c752-b7c0-4f99-816c-eb78faed9091",
+    "case_key": null,
+    "form_id": "moca_b",
+    "form_version": 1,
+    "scoring_version": 1,
+    "inputs": [
+      "demo-moca-001"
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "MoCA-B 总分",
+        "value": 24,
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "grade": {
+      "rule_id": "moca_b.cutoff",
+      "education": {
+        "years": 9,
+        "level": "中学",
+        "source": "explicit"
+      },
+      "band_label": "中学",
+      "node": 22,
+      "abnormal": false,
+      "text": "中学：参考节点 22（≤22 提示异常），当前 24 分，未提示异常"
+    },
+    "detail": [
+      {
+        "item_id": "exec_connect",
+        "raw": "错误",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "recall_immediate",
+        "raw": null,
+        "state": "skipped",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "fluency",
+        "raw": 2,
+        "state": "answered",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "orient_time",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "orient_year",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "orient_month",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "orient_weekday",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "orient_place",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "orient_city",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "calc_pay",
+        "raw": 3,
+        "state": "answered",
+        "score": 3,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "abs_train",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "abs_drum",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "abs_direction",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "recall_delayed",
+        "raw": 5,
+        "state": "answered",
+        "score": 5,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "visuo_count",
+        "raw": 10,
+        "state": "answered",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "naming_zebra",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "naming_peacock",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "naming_tiger",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "naming_butterfly",
+        "raw": "正确",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "att1_errors",
+        "raw": 2,
+        "state": "answered",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "att2_errors",
+        "raw": 4,
+        "state": "answered",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "rule_id": "sum_orient",
+        "type": "sum",
+        "value": 6,
+        "state": "computed"
+      },
+      {
+        "rule_id": "sum_abs",
+        "type": "sum",
+        "value": 3,
+        "state": "computed"
+      },
+      {
+        "rule_id": "sum_naming",
+        "type": "sum",
+        "value": 4,
+        "state": "computed"
+      },
+      {
+        "rule_id": "band_fluency",
+        "type": "band",
+        "value": 0,
+        "state": "computed"
+      },
+      {
+        "rule_id": "band_visuo",
+        "type": "band",
+        "value": 3,
+        "state": "computed"
+      },
+      {
+        "rule_id": "band_att1",
+        "type": "band",
+        "value": 0,
+        "state": "computed"
+      },
+      {
+        "rule_id": "band_att2",
+        "type": "band",
+        "value": 0,
+        "state": "computed"
+      },
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "value": 24,
+        "state": "computed"
+      }
+    ],
+    "na_count": 0,
+    "skipped_count": 1,
+    "evaluable_count": 20,
+    "computed_at": "2026-12-23T08:12:47.012Z"
+  }
+}

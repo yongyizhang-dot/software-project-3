@@ -1,0 +1,65 @@
+{
+  "form_id": "vft",
+  "name": "词语流畅性测验（VFT，1 分钟动物命名）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《4.最新量表操作说明修订版》p3：1 分钟内说动物名称；节点（≤为异常）初中 12 / 高中 13 / 大学 14",
+  "note": "手册按教育程度（初中/高中/大学）给节点；本配置按教育年限近似：≤9 年→初中 12、10-12 年→高中 13、≥13 年→大学 14（该映射为暂定，待组长确认）",
+  "items": [
+    {
+      "item_id": "vft_animals",
+      "text": "1 分钟内正确说出的动物名称个数",
+      "type": "number",
+      "score_mode": "value"
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "vft_animals"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "VFT 动物个数",
+        "rule_id": "total_sum",
+        "unit": "个",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "education_years",
+      "bands": [
+        {
+          "min": 0,
+          "max": 9,
+          "label": "初中（≤9 年）",
+          "node": 12,
+          "rule": "le"
+        },
+        {
+          "min": 10,
+          "max": 12,
+          "label": "高中（10-12 年）",
+          "node": 13,
+          "rule": "le"
+        },
+        {
+          "min": 13,
+          "max": null,
+          "label": "大学（≥13 年）",
+          "node": 14,
+          "rule": "le"
+        }
+      ]
+    }
+  }
+}

@@ -3,10 +3,10 @@ import { PLUGINS } from "./plugins.js";
 // 配置校验：对应《数据与接口约定》错误码 E3「计分规则缺失或配置不合法」
 // 返回错误数组，空数组表示通过。
 
-const RULE_TYPES = ["sum", "mean", "band", "formula"];
+const RULE_TYPES = ["sum", "mean", "band", "product", "formula"];
 const MODES = ["sum", "composite", "cdr_global", "none"];
 const ITEM_TYPES = ["single", "number", "time", "image", "timer", "text_note"];
-const CUTOFF_BY = ["education_years", "edu_level", "total"];
+const CUTOFF_BY = ["education_years", "edu_level", "age_years", "total"];
 
 export function validateSchema(schema) {
   const errors = [];
@@ -98,6 +98,12 @@ export function validateSchema(schema) {
         const last = rule.bands[rule.bands.length - 1];
         if (last.max !== null) err("E3", p + ".bands", "最后一档 max 必须为 null（无上界）");
       }
+    }
+    if (rule.type === "product") {
+      if (!Array.isArray(rule.inputs) || rule.inputs.length !== 2) err("E3", p + ".inputs", "product 需要恰好 2 个 inputs");
+      else rule.inputs.forEach(function (r, j) {
+        if (typeof r !== "string" || !known.has(r)) err("E3", p + ".inputs[" + j + "]", "引用了不存在的条目或规则：" + r);
+      });
     }
     if (rule.type === "formula") {
       if (!rule.fn || typeof rule.fn !== "string") err("E3", p + ".fn", "formula 需要 fn 名称");

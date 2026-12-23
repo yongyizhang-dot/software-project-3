@@ -1,0 +1,318 @@
+{
+  "form_id": "adas_cog",
+  "name": "阿尔茨海默病评价量表—认知分表（ADAS-Cog，第 1 套，12 项）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《6.ADAS-cog.pdf》p13-17：12 项，各项上限 10/5/5/5/5/8/12/5/5/5/5/5，合计 0-75【核算】；1-7 项现场施测，8-12 项观察者评定；无手册切点",
+  "note": "第 1、7 项为三次漏词/漏检数的平均数（mean 规则）；第 2 项按 17 件不正确数分 6 档；总分越高认知损害越重。",
+  "items": [
+    {
+      "item_id": "wrecall_1",
+      "text": "单词回忆 第 1 次：未能回忆出的单词数（0-10）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "wrecall_2",
+      "text": "单词回忆 第 2 次：未能回忆出的单词数（0-10）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "wrecall_3",
+      "text": "单词回忆 第 3 次：未能回忆出的单词数（0-10）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "naming_errors",
+      "text": "命名：12 物体 + 5 手指中命名不正确的件数（0-17）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "cmd_errors",
+      "text": "指令：不正确操作步骤数（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "construction_errors",
+      "text": "结构性练习：错误幅数（0-4；未作图/描图/部分/文字代替=5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "praxis_errors",
+      "text": "意向性练习：不正确步骤数（0-5）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "orientation_errors",
+      "text": "定向：错误题数（0-8）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "wrecog_1",
+      "text": "单词辨认 第 1 次：目标词答'否'的个数（0-12）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "wrecog_2",
+      "text": "单词辨认 第 2 次：目标词答'否'的个数（0-12）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "wrecog_3",
+      "text": "单词辨认 第 3 次：目标词答'否'的个数（0-12）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "instruction_recall",
+      "text": "回忆测验指令（依第 7 项提醒次数：0 无 / 1 忘记 1 次 / 2 提醒 2 次 / 3 提醒 3-4 次 / 4 提醒 5-6 次 / 5 ≥7 次）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0",
+          "score": 0
+        },
+        {
+          "label": "1",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "score": 5
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "spoken_language",
+      "text": "口语能力（0 无 … 5 重度）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0",
+          "score": 0
+        },
+        {
+          "label": "1",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "score": 5
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "word_finding",
+      "text": "找词困难（0 无 … 5 重度；不包括第 2 项命名表现）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0",
+          "score": 0
+        },
+        {
+          "label": "1",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "score": 5
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "comprehension",
+      "text": "语言理解力（0 正常 … 5 重度）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0",
+          "score": 0
+        },
+        {
+          "label": "1",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "score": 5
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "attention",
+      "text": "注意力（0 无 … 5 重度）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0",
+          "score": 0
+        },
+        {
+          "label": "1",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "score": 5
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "composite",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "mean_recall",
+        "type": "mean",
+        "inputs": [
+          "wrecall_1",
+          "wrecall_2",
+          "wrecall_3"
+        ]
+      },
+      {
+        "rule_id": "band_naming",
+        "type": "band",
+        "input": "naming_errors",
+        "bands": [
+          {
+            "max": 2,
+            "score": 0
+          },
+          {
+            "max": 5,
+            "score": 1
+          },
+          {
+            "max": 8,
+            "score": 2
+          },
+          {
+            "max": 11,
+            "score": 3
+          },
+          {
+            "max": 14,
+            "score": 4
+          },
+          {
+            "max": null,
+            "score": 5
+          }
+        ]
+      },
+      {
+        "rule_id": "mean_recog",
+        "type": "mean",
+        "inputs": [
+          "wrecog_1",
+          "wrecog_2",
+          "wrecog_3"
+        ]
+      },
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "mean_recall",
+          "band_naming",
+          "cmd_errors",
+          "construction_errors",
+          "praxis_errors",
+          "orientation_errors",
+          "mean_recog",
+          "instruction_recall",
+          "spoken_language",
+          "word_finding",
+          "comprehension",
+          "attention"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "ADAS-Cog 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ]
+  }
+}

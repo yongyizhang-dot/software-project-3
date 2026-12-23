@@ -1,0 +1,70 @@
+{
+  "form_id": "logic_memory",
+  "name": "逻辑记忆测试（故事延时回忆）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《1_AD临床前期SCD筛查量表》p21-22：只记录 30 分钟后延时回忆正确故事单元数，每单元 1 分，满分 25；≥16 年 ≤8 异常 / 8-15 年 ≤4 异常 / ≤7 年 ≤2 异常",
+  "items": [
+    {
+      "item_id": "lm_immediate",
+      "text": "即时回忆：正确故事单元数（0-25，仅记录不计分）",
+      "type": "number",
+      "scored": false
+    },
+    {
+      "item_id": "lm_delayed",
+      "text": "30 分钟后延时回忆：正确故事单元数（0-25）",
+      "type": "number",
+      "score_mode": "value"
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "lm_delayed"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "延时回忆得分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "education_years",
+      "bands": [
+        {
+          "min": 0,
+          "max": 7,
+          "label": "≤7 年",
+          "node": 2,
+          "rule": "le"
+        },
+        {
+          "min": 8,
+          "max": 15,
+          "label": "8-15 年",
+          "node": 4,
+          "rule": "le"
+        },
+        {
+          "min": 16,
+          "max": null,
+          "label": "≥16 年",
+          "node": 8,
+          "rule": "le"
+        }
+      ]
+    }
+  }
+}

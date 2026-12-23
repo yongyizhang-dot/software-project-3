@@ -1,0 +1,106 @@
+{
+  "form_id": "mes",
+  "name": "记忆与执行功能量表（MES）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《4.最新量表操作说明修订版》p5-6：7 题，满分 100（10×3+10+10+10+20+10+10）；界值 75 分（所有教育程度）",
+  "items": [
+    {
+      "item_id": "mes_1a",
+      "text": "第 1 题 三试学习句（第 1 遍，要点数 0-10）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "mes_1b",
+      "text": "第 1 题 三试学习句（第 2 遍，0-10）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "mes_1c",
+      "text": "第 1 题 三试学习句（第 3 遍，0-10）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "mes_2",
+      "text": "第 2 题 流畅性（厨房里有的东西，30 秒，0-10）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "mes_3",
+      "text": "第 3 题 扣指（矛盾刺激，满分 10，错一个扣 1 分）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "mes_4",
+      "text": "第 4 题 短延迟回忆（0-10）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "mes_5",
+      "text": "第 5 题 手指结构（5 小项，满分 20）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "mes_6",
+      "text": "第 6 题 扣指（敲-不敲，满分 10，错一个扣 1 分）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "mes_7",
+      "text": "第 7 题 长延迟回忆（0-10）",
+      "type": "number",
+      "score_mode": "value"
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "mes_1a",
+          "mes_1b",
+          "mes_1c",
+          "mes_2",
+          "mes_3",
+          "mes_4",
+          "mes_5",
+          "mes_6",
+          "mes_7"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "MES 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "total",
+      "bands": [
+        {
+          "min": 0,
+          "max": 100,
+          "label": "所有教育程度",
+          "node": 75,
+          "rule": "le"
+        }
+      ]
+    }
+  }
+}

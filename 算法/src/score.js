@@ -152,6 +152,10 @@ function scoreWithSchema(response, schema, subject) {
       value = vals.length ? vals.reduce(function (a, b) { return a + b; }, 0) / vals.length : null;
     } else if (rule.type === "band") {
       value = bandScore(refRaw(rule.input), rule.bands);
+    } else if (rule.type === "product") {
+      const pa = refScored(rule.inputs[0]);
+      const pb = refScored(rule.inputs[1]);
+      value = (pa === null || pb === null) ? null : pa * pb;
     } else if (rule.type === "formula") {
       const args = {};
       rule.inputs.forEach(function (ref) { args[ref] = refRaw(ref); });
@@ -177,6 +181,7 @@ function scoreWithSchema(response, schema, subject) {
 
   return {
     score_uuid: newId(),
+    response_uuid: response && response.response_uuid ? response.response_uuid : null,
     case_key: response && response.case_key ? response.case_key : null,
     form_id: schema.form_id,
     form_version: schema.version,
@@ -206,6 +211,16 @@ function buildGrade(schema, subject, metrics, primaryMetric, naCount) {
     band = (cutoff.bands || []).find(function (b) {
       const minOk = b.min === null || b.min === undefined || total >= b.min;
       const maxOk = b.max === null || b.max === undefined || total <= b.max;
+      return minOk && maxOk;
+    }) || null;
+  } else if (cutoff.by === "age_years") {
+    const age = subject && subject.age_years !== undefined ? subject.age_years : (subject ? subject.age : null);
+    if (age === null || age === undefined) {
+      return { text: "缺少年龄信息，未给出参考分级", abnormal: null, rule_id: null, education: edu };
+    }
+    band = (cutoff.bands || []).find(function (b) {
+      const minOk = b.min === null || b.min === undefined || age >= b.min;
+      const maxOk = b.max === null || b.max === undefined || age <= b.max;
       return minOk && maxOk;
     }) || null;
   } else if (cutoff.by === "edu_level") {

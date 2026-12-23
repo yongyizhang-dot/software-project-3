@@ -99,9 +99,22 @@ export function cdrGlobal(v) {
   return result;
 }
 
+// 爱丁堡利手指数：结果 = 两侧差值（右 - 左）x 5
+// 条目原始分约定：左手 = -2，右手 = +2，双手均可 = 0（即每项"右得分 - 左得分"）
+// 手册依据：《4.最新量表操作说明修订版》p2「结果=两侧差值（右-左）x5」
+export function edinburghIndex(v) {
+  let diff = 0;
+  Object.keys(v).forEach(function (k) {
+    const n = Number(v[k]);
+    if (Number.isFinite(n)) diff += n;
+  });
+  return diff * 5;
+}
+
 export const PLUGINS = {
   "psqi.sleep_efficiency": psqiSleepEfficiency,
-  "cdr.global": cdrGlobal
+  "cdr.global": cdrGlobal,
+  "edinburgh.index": edinburghIndex
 };
 
 export const PLUGIN_NAMES = Object.keys(PLUGINS);

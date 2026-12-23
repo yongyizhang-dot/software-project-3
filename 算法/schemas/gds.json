@@ -1,0 +1,327 @@
+{
+  "form_id": "gds",
+  "name": "老年抑郁量表（GDS-15）",
+  "version": 1,
+  "respondent_type": "self",
+  "source": "《4.最新量表操作说明修订版》p5：15 条，5 条反序（第 1/5/7/11/13 题答'否'得 1 分）；0-4 正常 / 5-8 轻度 / 9-11 中度 / 12-15 重度",
+  "note": "reverse=true 的条目：选项 是=1/否=0 经反向后答'否'得 1 分。",
+  "items": [
+    {
+      "item_id": "g1",
+      "text": "你对你的生活基本满意吗？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": true,
+      "required": true
+    },
+    {
+      "item_id": "g2",
+      "text": "你是否已经放弃了许多爱好与兴趣？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    },
+    {
+      "item_id": "g3",
+      "text": "你是否觉得生活空虚？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    },
+    {
+      "item_id": "g4",
+      "text": "你是否感到厌倦？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    },
+    {
+      "item_id": "g5",
+      "text": "你是否大部分时间精力充沛？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": true,
+      "required": true
+    },
+    {
+      "item_id": "g6",
+      "text": "你是否害怕会有不幸的事落到你头上？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    },
+    {
+      "item_id": "g7",
+      "text": "你是否大部分时间感到幸福？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": true,
+      "required": true
+    },
+    {
+      "item_id": "g8",
+      "text": "你是否经常感到孤立无援？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    },
+    {
+      "item_id": "g9",
+      "text": "你是否愿意呆在家里而不愿去室外做些新鲜事？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    },
+    {
+      "item_id": "g10",
+      "text": "你是否觉得记忆力比以前差？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    },
+    {
+      "item_id": "g11",
+      "text": "你觉得现在活着很开心吗？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": true,
+      "required": true
+    },
+    {
+      "item_id": "g12",
+      "text": "你是否觉得像现在这样活着毫无意义？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    },
+    {
+      "item_id": "g13",
+      "text": "你觉得生活充满活力吗？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": true,
+      "required": true
+    },
+    {
+      "item_id": "g14",
+      "text": "你是否觉得你的处境已毫无希望？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    },
+    {
+      "item_id": "g15",
+      "text": "你是否觉得大多数人比你强得多？",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "reverse": false,
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "g1",
+          "g2",
+          "g3",
+          "g4",
+          "g5",
+          "g6",
+          "g7",
+          "g8",
+          "g9",
+          "g10",
+          "g11",
+          "g12",
+          "g13",
+          "g14",
+          "g15"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "GDS-15 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "total",
+      "bands": [
+        {
+          "min": 0,
+          "max": 4,
+          "ref": "0-4：正常"
+        },
+        {
+          "min": 5,
+          "max": 8,
+          "ref": "5-8：轻度抑郁"
+        },
+        {
+          "min": 9,
+          "max": 11,
+          "ref": "9-11：中度抑郁"
+        },
+        {
+          "min": 12,
+          "max": 15,
+          "ref": "12-15：重度抑郁"
+        }
+      ]
+    }
+  }
+}

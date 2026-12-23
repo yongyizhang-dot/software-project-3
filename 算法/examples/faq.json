@@ -1,0 +1,185 @@
+{
+  "exported_at": "2026-12-23T10:00:00+08:00",
+  "form_id": "faq",
+  "description": "FAQ 样例：q9、q10 为不适用(NA)，8 个可评条目共 6 分 → 6-8 SCD 参考范围（含 NA，仅供参考）",
+  "subject": {
+    "edu_years": 9
+  },
+  "responses": [
+    {
+      "response_uuid": "demo-faq-001",
+      "subject_uuid": "demo-subject-001",
+      "form_id": "faq",
+      "form_version": 1,
+      "respondent_type": "informant",
+      "status": "completed",
+      "case_key": null,
+      "answers": [
+        {
+          "item_id": "q1",
+          "value": "1 有些困难，需要他人指导或监督",
+          "state": "answered"
+        },
+        {
+          "item_id": "q2",
+          "value": "1 有些困难，需要他人指导或监督",
+          "state": "answered"
+        },
+        {
+          "item_id": "q3",
+          "value": "1 有些困难，需要他人指导或监督",
+          "state": "answered"
+        },
+        {
+          "item_id": "q4",
+          "value": "1 有些困难，需要他人指导或监督",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5",
+          "value": "1 有些困难，需要他人指导或监督",
+          "state": "answered"
+        },
+        {
+          "item_id": "q6",
+          "value": "1 有些困难，需要他人指导或监督",
+          "state": "answered"
+        },
+        {
+          "item_id": "q7",
+          "value": "0 没有任何困难，能独立完成，不需他人帮助",
+          "state": "answered"
+        },
+        {
+          "item_id": "q8",
+          "value": "0 没有任何困难，能独立完成，不需他人帮助",
+          "state": "answered"
+        },
+        {
+          "item_id": "q9",
+          "value": null,
+          "state": "na"
+        },
+        {
+          "item_id": "q10",
+          "value": null,
+          "state": "na"
+        }
+      ],
+      "updated_at": "2026-12-23T10:00:00+08:00"
+    }
+  ],
+  "score": {
+    "score_uuid": "9e3fa32c-5975-4ab1-827d-b2e99d9a6651",
+    "case_key": null,
+    "form_id": "faq",
+    "form_version": 1,
+    "scoring_version": 1,
+    "inputs": [
+      "demo-faq-001"
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "FAQ 总分",
+        "value": 6,
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "grade": {
+      "rule_id": "faq.cutoff",
+      "education": {
+        "years": 9,
+        "level": "中学",
+        "source": "derived"
+      },
+      "band_label": null,
+      "abnormal": null,
+      "text": "6-8：SCD 参考范围",
+      "caveat": "存在不适用(NA)条目，参考分级仅供参考"
+    },
+    "detail": [
+      {
+        "item_id": "q1",
+        "raw": "1 有些困难，需要他人指导或监督",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q2",
+        "raw": "1 有些困难，需要他人指导或监督",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q3",
+        "raw": "1 有些困难，需要他人指导或监督",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q4",
+        "raw": "1 有些困难，需要他人指导或监督",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5",
+        "raw": "1 有些困难，需要他人指导或监督",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q6",
+        "raw": "1 有些困难，需要他人指导或监督",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q7",
+        "raw": "0 没有任何困难，能独立完成，不需他人帮助",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q8",
+        "raw": "0 没有任何困难，能独立完成，不需他人帮助",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q9",
+        "raw": null,
+        "state": "na",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q10",
+        "raw": null,
+        "state": "na",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "value": 6,
+        "state": "computed"
+      }
+    ],
+    "na_count": 2,
+    "skipped_count": 0,
+    "evaluable_count": 8,
+    "computed_at": "2026-12-23T08:12:47.012Z"
+  }
+}

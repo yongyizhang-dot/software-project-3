@@ -1,0 +1,123 @@
+{
+  "form_id": "avlt_h",
+  "name": "听觉词语学习测验（AVLT-H）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《4.最新量表操作说明修订版》p3：每对 1 分；即刻/延迟每次满分 12；再认总分=24-错误数；节点（≤为异常）：50-59 岁 5 / 60-69 岁 4 / 70-79 岁 3；再认 20 / 19 / 18",
+  "note": "cutoff 以 20 分钟延迟回忆（n5）按年龄分层；再认节点 20/19/18 见 source（单一 cutoff 仅支持一个指标）。",
+  "items": [
+    {
+      "item_id": "n1",
+      "text": "N1 即刻回忆正确数（0-12）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "n2",
+      "text": "N2 即刻回忆正确数（0-12）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "n3",
+      "text": "N3 即刻回忆正确数（0-12）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "n4",
+      "text": "N4 5 分钟延迟回忆正确数（0-12）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "n5",
+      "text": "N5 20 分钟延迟回忆正确数（0-12）",
+      "type": "number",
+      "score_mode": "value"
+    },
+    {
+      "item_id": "n7",
+      "text": "N7 再认正确数（24-错误数，0-24）",
+      "type": "number",
+      "score_mode": "value"
+    }
+  ],
+  "scoring": {
+    "mode": "composite",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "immediate_sum",
+        "type": "sum",
+        "inputs": [
+          "n1",
+          "n2",
+          "n3"
+        ]
+      },
+      {
+        "rule_id": "delay_20min",
+        "type": "sum",
+        "inputs": [
+          "n5"
+        ]
+      },
+      {
+        "rule_id": "recognition",
+        "type": "sum",
+        "inputs": [
+          "n7"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "delay_20min",
+        "label": "20 分钟延迟回忆",
+        "rule_id": "delay_20min",
+        "unit": "分",
+        "primary": true
+      },
+      {
+        "key": "immediate_sum",
+        "label": "即刻回忆 3 次合计",
+        "rule_id": "immediate_sum",
+        "unit": "分"
+      },
+      {
+        "key": "recognition",
+        "label": "再认正确数",
+        "rule_id": "recognition",
+        "unit": "分"
+      }
+    ],
+    "cutoff": {
+      "metric": "delay_20min",
+      "by": "age_years",
+      "bands": [
+        {
+          "min": 50,
+          "max": 59,
+          "label": "50-59 岁",
+          "node": 5,
+          "rule": "le"
+        },
+        {
+          "min": 60,
+          "max": 69,
+          "label": "60-69 岁",
+          "node": 4,
+          "rule": "le"
+        },
+        {
+          "min": 70,
+          "max": 79,
+          "label": "70-79 岁",
+          "node": 3,
+          "rule": "le"
+        }
+      ]
+    }
+  }
+}

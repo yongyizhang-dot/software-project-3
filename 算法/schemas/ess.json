@@ -1,0 +1,256 @@
+{
+  "form_id": "ess",
+  "name": "爱泼沃斯嗜睡量表（ESS）",
+  "version": 1,
+  "respondent_type": "self",
+  "source": "《4.最新量表操作说明修订版》p9：8 个场景 ×0-3，>6 提示日间瞌睡倾向 / >11 过度日间瞌睡 / >16 危险性日间瞌睡",
+  "items": [
+    {
+      "item_id": "e1",
+      "text": "坐着阅读书刊时",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 不会打瞌睡",
+          "score": 0
+        },
+        {
+          "label": "1 可能性很小",
+          "score": 1
+        },
+        {
+          "label": "2 中等可能",
+          "score": 2
+        },
+        {
+          "label": "3 很可能打瞌睡",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "e2",
+      "text": "看电视时",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 不会打瞌睡",
+          "score": 0
+        },
+        {
+          "label": "1 可能性很小",
+          "score": 1
+        },
+        {
+          "label": "2 中等可能",
+          "score": 2
+        },
+        {
+          "label": "3 很可能打瞌睡",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "e3",
+      "text": "在沉闷公共场所坐着不动时（如剧场、开会）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 不会打瞌睡",
+          "score": 0
+        },
+        {
+          "label": "1 可能性很小",
+          "score": 1
+        },
+        {
+          "label": "2 中等可能",
+          "score": 2
+        },
+        {
+          "label": "3 很可能打瞌睡",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "e4",
+      "text": "连续乘坐汽车 1 小时无间断",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 不会打瞌睡",
+          "score": 0
+        },
+        {
+          "label": "1 可能性很小",
+          "score": 1
+        },
+        {
+          "label": "2 中等可能",
+          "score": 2
+        },
+        {
+          "label": "3 很可能打瞌睡",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "e5",
+      "text": "条件允许情况下，下午躺下休息时",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 不会打瞌睡",
+          "score": 0
+        },
+        {
+          "label": "1 可能性很小",
+          "score": 1
+        },
+        {
+          "label": "2 中等可能",
+          "score": 2
+        },
+        {
+          "label": "3 很可能打瞌睡",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "e6",
+      "text": "坐着与人谈话时",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 不会打瞌睡",
+          "score": 0
+        },
+        {
+          "label": "1 可能性很小",
+          "score": 1
+        },
+        {
+          "label": "2 中等可能",
+          "score": 2
+        },
+        {
+          "label": "3 很可能打瞌睡",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "e7",
+      "text": "未饮酒午餐后安静地坐着",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 不会打瞌睡",
+          "score": 0
+        },
+        {
+          "label": "1 可能性很小",
+          "score": 1
+        },
+        {
+          "label": "2 中等可能",
+          "score": 2
+        },
+        {
+          "label": "3 很可能打瞌睡",
+          "score": 3
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "e8",
+      "text": "遇到堵车，在停车的几分钟里",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 不会打瞌睡",
+          "score": 0
+        },
+        {
+          "label": "1 可能性很小",
+          "score": 1
+        },
+        {
+          "label": "2 中等可能",
+          "score": 2
+        },
+        {
+          "label": "3 很可能打瞌睡",
+          "score": 3
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "e8"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "ESS 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "total",
+      "bands": [
+        {
+          "min": 0,
+          "max": 6,
+          "ref": "0-6：正常范围"
+        },
+        {
+          "min": 7,
+          "max": 11,
+          "ref": "7-11：提示日间瞌睡倾向（>6）"
+        },
+        {
+          "min": 12,
+          "max": 16,
+          "ref": "12-16：提示过度日间瞌睡（>11）"
+        },
+        {
+          "min": 17,
+          "max": 24,
+          "ref": "17-24：提示有危险性的日间瞌睡（>16）"
+        }
+      ]
+    }
+  }
+}

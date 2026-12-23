@@ -5,12 +5,14 @@ import { loadSchema } from "./helpers.js";
 
 const scoring = createScoring();
 
-test("门面：8 份量表注册与配置自检", function () {
+test("门面：量表注册与配置自检（一期 8 + 二期 15 = 23）", function () {
   const forms = scoring.listForms().map(function (f) { return f.form_id; }).sort();
-  assert.deepEqual(forms, ["cdr_informant", "cdr_patient", "cdr_rating", "faq", "mmse", "moca_b", "psqi", "scd_q9"]);
+  ["cdr_informant", "cdr_patient", "cdr_rating", "faq", "mmse", "moca_b", "psqi", "scd_q9"].forEach(function (id) {
+    assert.ok(forms.indexOf(id) >= 0, "缺少一期量表 " + id);
+  });
   const errors = scoring.validateAll().filter(function (x) { return x.errors.length > 0; });
   assert.deepEqual(errors, []);
-  assert.equal(Object.keys(SCHEMAS).length, 8);
+  assert.equal(Object.keys(SCHEMAS).length, 23);
 });
 
 test("门面：SCD-Q9 计分与提交前校验", function () {

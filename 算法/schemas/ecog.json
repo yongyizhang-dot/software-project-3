@@ -1,0 +1,369 @@
+{
+  "form_id": "ecog",
+  "name": "日常认知量表（Ecog，12 条）",
+  "version": 1,
+  "respondent_type": "informant",
+  "source": "《4.最新量表操作说明修订版》p7-8：12 条 1-4 级、NA；均分 1-4；最佳划界分 2.30（识痴呆，敏感性 80%/特异性 81%）、2.83（痴呆 vs 正常，特异性 95%）、1.54（MCI vs 正常，特异性 62%）",
+  "note": "总分 = 所有项目得分相加 ÷ 完成项目数（NA 不计）；1-4 级，越高越差。",
+  "items": [
+    {
+      "item_id": "e1",
+      "text": "记得自己把东西放在哪里",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e2",
+      "text": "记得今天是几号或星期几",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e3",
+      "text": "能听懂口头的指令",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e4",
+      "text": "在与人交谈中能正确表达自己的想法",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e5",
+      "text": "能看着地图找到一个新地方",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e6",
+      "text": "到去过很多次的地方时，能认得路",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e7",
+      "text": "能预计天气的变化，并根据变化调整自己的计划",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e8",
+      "text": "对可能要发生的事情预先做好应对计划（未雨绸缪）",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e9",
+      "text": "保持工作和生活环境的整洁",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e10",
+      "text": "准确、有条不紊地记账而不出错",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e11",
+      "text": "能同时做两件事（比如一边看电视一边打毛线）",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    },
+    {
+      "item_id": "e12",
+      "text": "烧饭或工作的同时能说话",
+      "type": "single",
+      "options": [
+        {
+          "label": "1 比 10 年前好，或跟 10 年前差不多",
+          "score": 1
+        },
+        {
+          "label": "2 好像差一点，或偶尔差一点",
+          "score": 2
+        },
+        {
+          "label": "3 肯定差一点",
+          "score": 3
+        },
+        {
+          "label": "4 差多了，或明显减退",
+          "score": 4
+        }
+      ],
+      "allow_na": true,
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "composite",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "mean_score",
+        "type": "mean",
+        "inputs": [
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "e8",
+          "e9",
+          "e10",
+          "e11",
+          "e12"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "mean",
+        "label": "Ecog 均分",
+        "rule_id": "mean_score",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "mean",
+      "by": "total",
+      "bands": [
+        {
+          "min": 0,
+          "max": 1.53,
+          "ref": "<1.54：未达任何界值"
+        },
+        {
+          "min": 1.54,
+          "max": 2.29,
+          "ref": "1.54-2.29：达到 MCI 鉴别界值 1.54"
+        },
+        {
+          "min": 2.3,
+          "max": 2.82,
+          "ref": "2.30-2.82：达到痴呆识别界值 2.30"
+        },
+        {
+          "min": 2.83,
+          "max": 4,
+          "ref": "≥2.83：达到痴呆 vs 正常高特异界值"
+        }
+      ]
+    }
+  }
+}

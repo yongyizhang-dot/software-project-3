@@ -1,0 +1,163 @@
+{
+  "exported_at": "2026-12-23T10:00:00+08:00",
+  "form_id": "scd_q9",
+  "description": "SCD-Q9 样例：6 道是否题 + 3 道频率题，含 0.5 分（总分 6.5）",
+  "subject": {
+    "edu_years": 9,
+    "edu_level": "中学"
+  },
+  "responses": [
+    {
+      "response_uuid": "demo-scd-001",
+      "subject_uuid": "demo-subject-001",
+      "form_id": "scd_q9",
+      "form_version": 1,
+      "respondent_type": "self",
+      "status": "completed",
+      "case_key": null,
+      "answers": [
+        {
+          "item_id": "q1",
+          "value": "是",
+          "state": "answered"
+        },
+        {
+          "item_id": "q2",
+          "value": "否",
+          "state": "answered"
+        },
+        {
+          "item_id": "q3",
+          "value": "是",
+          "state": "answered"
+        },
+        {
+          "item_id": "q4",
+          "value": "经常",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5",
+          "value": "偶尔",
+          "state": "answered"
+        },
+        {
+          "item_id": "q6",
+          "value": "是",
+          "state": "answered"
+        },
+        {
+          "item_id": "q7",
+          "value": "从未",
+          "state": "answered"
+        },
+        {
+          "item_id": "q8",
+          "value": "是",
+          "state": "answered"
+        },
+        {
+          "item_id": "q9",
+          "value": "是",
+          "state": "answered"
+        }
+      ],
+      "updated_at": "2026-12-23T10:00:00+08:00"
+    }
+  ],
+  "score": {
+    "score_uuid": "0fa720ec-3e0d-4bb4-8a2c-9af16a26638c",
+    "case_key": null,
+    "form_id": "scd_q9",
+    "form_version": 1,
+    "scoring_version": 1,
+    "inputs": [
+      "demo-scd-001"
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "SCD-Q9 总分",
+        "value": 6.5,
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "grade": null,
+    "detail": [
+      {
+        "item_id": "q1",
+        "raw": "是",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q2",
+        "raw": "否",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q3",
+        "raw": "是",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q4",
+        "raw": "经常",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5",
+        "raw": "偶尔",
+        "state": "answered",
+        "score": 0.5,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q6",
+        "raw": "是",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q7",
+        "raw": "从未",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q8",
+        "raw": "是",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q9",
+        "raw": "是",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "value": 6.5,
+        "state": "computed"
+      }
+    ],
+    "na_count": 0,
+    "skipped_count": 0,
+    "evaluable_count": 9,
+    "computed_at": "2026-12-23T08:12:47.009Z"
+  }
+}

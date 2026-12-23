@@ -1,0 +1,262 @@
+{
+  "form_id": "handedness",
+  "name": "爱丁堡利手量表",
+  "version": 1,
+  "respondent_type": "self",
+  "source": "《4.最新量表操作说明修订版》p2：结果 = 两侧差值（右-左）×5；<-40 左利手 / -40~+40 双利手 / >+40 右利手",
+  "note": "每个动作原始分：左手=-2，右手=+2，双手均可=0（即每项=右得分-左得分）；指数=10 项之和×5（edinburgh.index 插件）。",
+  "items": [
+    {
+      "item_id": "h1",
+      "text": "写字",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h2",
+      "text": "画画",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h3",
+      "text": "扔东西",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h4",
+      "text": "用剪子",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h5",
+      "text": "刷牙",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h6",
+      "text": "用刀子",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h7",
+      "text": "用勺子",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h8",
+      "text": "梳头",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h9",
+      "text": "划火柴",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h10",
+      "text": "打开瓶盖",
+      "type": "single",
+      "options": [
+        {
+          "label": "左手",
+          "score": -2
+        },
+        {
+          "label": "右手",
+          "score": 2
+        },
+        {
+          "label": "双手均可",
+          "score": 0
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "composite",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "index",
+        "type": "formula",
+        "fn": "edinburgh.index",
+        "inputs": [
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "h7",
+          "h8",
+          "h9",
+          "h10"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "index",
+        "label": "利手指数",
+        "rule_id": "index",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "index",
+      "by": "total",
+      "bands": [
+        {
+          "min": -100,
+          "max": -41,
+          "ref": "< -40：左利手"
+        },
+        {
+          "min": -40,
+          "max": 40,
+          "ref": "-40 ~ +40：双利手"
+        },
+        {
+          "min": 41,
+          "max": 100,
+          "ref": "> +40：右利手"
+        }
+      ]
+    }
+  }
+}

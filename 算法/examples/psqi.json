@@ -1,0 +1,352 @@
+{
+  "exported_at": "2026-12-23T10:00:00+08:00",
+  "form_id": "psqi",
+  "description": "PSQI 样例：23:00 上床、06:30 起床、睡 6 小时，7 个成分合成 0-21 总分",
+  "subject": {
+    "edu_years": 9
+  },
+  "responses": [
+    {
+      "response_uuid": "demo-psqi-001",
+      "subject_uuid": "demo-subject-001",
+      "form_id": "psqi",
+      "form_version": 1,
+      "respondent_type": "self",
+      "status": "completed",
+      "case_key": null,
+      "answers": [
+        {
+          "item_id": "q1",
+          "value": "23:00",
+          "state": "answered"
+        },
+        {
+          "item_id": "q2",
+          "value": 30,
+          "state": "answered"
+        },
+        {
+          "item_id": "q3",
+          "value": "06:30",
+          "state": "answered"
+        },
+        {
+          "item_id": "q4",
+          "value": 6,
+          "state": "answered"
+        },
+        {
+          "item_id": "q5a",
+          "value": "1-2 次/周",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5b",
+          "value": "1-2 次/周",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5c",
+          "value": "小于 1 次/周",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5d",
+          "value": "无",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5e",
+          "value": "无",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5f",
+          "value": "无",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5g",
+          "value": "无",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5h",
+          "value": "无",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5i",
+          "value": "无",
+          "state": "answered"
+        },
+        {
+          "item_id": "q5j",
+          "value": "无",
+          "state": "answered"
+        },
+        {
+          "item_id": "q6",
+          "value": "较好",
+          "state": "answered"
+        },
+        {
+          "item_id": "q7",
+          "value": "无",
+          "state": "answered"
+        },
+        {
+          "item_id": "q8",
+          "value": "小于 1 次/周",
+          "state": "answered"
+        },
+        {
+          "item_id": "q9",
+          "value": "偶尔有",
+          "state": "answered"
+        },
+        {
+          "item_id": "q10",
+          "value": null,
+          "state": "skipped"
+        }
+      ],
+      "updated_at": "2026-12-23T10:00:00+08:00"
+    }
+  ],
+  "score": {
+    "score_uuid": "b5d99877-8af9-4a60-adfa-75198b147dd7",
+    "case_key": null,
+    "form_id": "psqi",
+    "form_version": 1,
+    "scoring_version": 1,
+    "inputs": [
+      "demo-psqi-001"
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "PSQI 总分",
+        "value": 8,
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "grade": {
+      "rule_id": "psqi.cutoff",
+      "education": {
+        "years": 9,
+        "level": "中学",
+        "source": "derived"
+      },
+      "band_label": null,
+      "abnormal": null,
+      "text": "6-10：睡眠质量还行"
+    },
+    "detail": [
+      {
+        "item_id": "q1",
+        "raw": "23:00",
+        "state": "answered",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q2",
+        "raw": 30,
+        "state": "answered",
+        "score": 30,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q3",
+        "raw": "06:30",
+        "state": "answered",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q4",
+        "raw": 6,
+        "state": "answered",
+        "score": 6,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5a",
+        "raw": "1-2 次/周",
+        "state": "answered",
+        "score": 2,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5b",
+        "raw": "1-2 次/周",
+        "state": "answered",
+        "score": 2,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5c",
+        "raw": "小于 1 次/周",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5d",
+        "raw": "无",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5e",
+        "raw": "无",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5f",
+        "raw": "无",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5g",
+        "raw": "无",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5h",
+        "raw": "无",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5i",
+        "raw": "无",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q5j",
+        "raw": "无",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q6",
+        "raw": "较好",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q7",
+        "raw": "无",
+        "state": "answered",
+        "score": 0,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q8",
+        "raw": "小于 1 次/周",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q9",
+        "raw": "偶尔有",
+        "state": "answered",
+        "score": 1,
+        "rule_id": "item"
+      },
+      {
+        "item_id": "q10",
+        "raw": null,
+        "state": "skipped",
+        "score": null,
+        "rule_id": "item"
+      },
+      {
+        "rule_id": "b_q2",
+        "type": "band",
+        "value": 1,
+        "state": "computed"
+      },
+      {
+        "rule_id": "sum_b_parts",
+        "type": "sum",
+        "value": 3,
+        "state": "computed"
+      },
+      {
+        "rule_id": "band_b",
+        "type": "band",
+        "value": 2,
+        "state": "computed"
+      },
+      {
+        "rule_id": "band_c",
+        "type": "band",
+        "value": 2,
+        "state": "computed"
+      },
+      {
+        "rule_id": "eff",
+        "type": "formula",
+        "value": 80,
+        "state": "computed"
+      },
+      {
+        "rule_id": "band_d",
+        "type": "band",
+        "value": 1,
+        "state": "computed"
+      },
+      {
+        "rule_id": "sum_5b_5j",
+        "type": "sum",
+        "value": 3,
+        "state": "computed"
+      },
+      {
+        "rule_id": "band_e",
+        "type": "band",
+        "value": 1,
+        "state": "computed"
+      },
+      {
+        "rule_id": "sum_g_parts",
+        "type": "sum",
+        "value": 2,
+        "state": "computed"
+      },
+      {
+        "rule_id": "band_g",
+        "type": "band",
+        "value": 1,
+        "state": "computed"
+      },
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "value": 8,
+        "state": "computed"
+      }
+    ],
+    "na_count": 0,
+    "skipped_count": 1,
+    "evaluable_count": 18,
+    "computed_at": "2026-12-23T08:12:47.013Z"
+  }
+}

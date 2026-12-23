@@ -1,0 +1,467 @@
+{
+  "form_id": "hama",
+  "name": "汉密尔顿焦虑量表（HAMA-14）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《4.最新量表操作说明修订版》p2：14 项，0-4 五级；≥29 可能严重焦虑 / ≥21 明显焦虑 / ≥14 肯定有焦虑 / ≥7 可能有焦虑 / <7 无焦虑",
+  "items": [
+    {
+      "item_id": "a1",
+      "text": "焦虑心境",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a2",
+      "text": "紧张",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a3",
+      "text": "害怕",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a4",
+      "text": "失眠",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a5",
+      "text": "认知功能",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a6",
+      "text": "抑郁心境",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a7",
+      "text": "躯体性焦虑（肌肉系统）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a8",
+      "text": "躯体性焦虑（感觉系统）",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a9",
+      "text": "心血管系统症状",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a10",
+      "text": "呼吸系统症状",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a11",
+      "text": "胃肠道症状",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a12",
+      "text": "生殖泌尿系统症状",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a13",
+      "text": "植物神经系统症状",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "a14",
+      "text": "会谈时行为表现",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "a1",
+          "a2",
+          "a3",
+          "a4",
+          "a5",
+          "a6",
+          "a7",
+          "a8",
+          "a9",
+          "a10",
+          "a11",
+          "a12",
+          "a13",
+          "a14"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "HAMA-14 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "total",
+      "bands": [
+        {
+          "min": 0,
+          "max": 6,
+          "ref": "0-6：无焦虑（<7）"
+        },
+        {
+          "min": 7,
+          "max": 13,
+          "ref": "7-13：可能有焦虑（≥7）"
+        },
+        {
+          "min": 14,
+          "max": 20,
+          "ref": "14-20：肯定有焦虑（≥14）"
+        },
+        {
+          "min": 21,
+          "max": 28,
+          "ref": "21-28：肯定有明显焦虑（≥21）"
+        },
+        {
+          "min": 29,
+          "max": 56,
+          "ref": "≥29：可能为严重焦虑"
+        }
+      ]
+    }
+  }
+}

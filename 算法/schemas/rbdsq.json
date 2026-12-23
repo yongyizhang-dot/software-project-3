@@ -1,0 +1,272 @@
+{
+  "form_id": "rbdsq",
+  "name": "快速眼动睡眠期行为障碍量表（RBDSQ）",
+  "version": 1,
+  "respondent_type": "self",
+  "source": "《4.最新量表操作说明修订版》p9：答'是'得 1 分，总分 13 分；普通人群诊断阈值 5，帕金森病患者阈值 6",
+  "items": [
+    {
+      "item_id": "r1",
+      "text": "我有时做很生动的梦",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r2",
+      "text": "我梦里常出现带攻击或暴力行为",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r3",
+      "text": "我睡着后所做的动作大部分与我的梦境一致",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r4",
+      "text": "我知道睡着时我的手或脚会动",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r5",
+      "text": "我睡着时曾发生或几乎要发生自己受伤或伤及床伴的事",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r6_1",
+      "text": "睡眠中：说梦话、大声哭喊、咒骂、大笑",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r6_2",
+      "text": "睡眠中：突发肢体大动作，如'打斗'",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r6_3",
+      "text": "睡眠中：没必要的复杂动作，如挥手、敬礼、拍蚊子、手伸出床外",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r6_4",
+      "text": "睡眠中：东西掉下床，如床头灯、书本、眼镜等",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r7",
+      "text": "我曾被睡觉后做出的动作惊醒",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r8",
+      "text": "醒后梦的大部分内容我记得很清楚",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r9",
+      "text": "我的睡眠常受上述情况影响",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "r10",
+      "text": "我曾患或正患神经系统疾病（如脑卒中、脑外伤后帕金森综合征、不安腿综合征、发作性睡病、抑郁、癫痫、脑炎等）",
+      "type": "single",
+      "options": [
+        {
+          "label": "是",
+          "score": 1
+        },
+        {
+          "label": "否",
+          "score": 0
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6_1",
+          "r6_2",
+          "r6_3",
+          "r6_4",
+          "r7",
+          "r8",
+          "r9",
+          "r10"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "RBDSQ 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "total",
+      "bands": [
+        {
+          "min": 0,
+          "max": 4,
+          "ref": "0-4：未达阈值（普通人群阈值 5）"
+        },
+        {
+          "min": 5,
+          "max": 5,
+          "ref": "5：达到普通人群阈值 5"
+        },
+        {
+          "min": 6,
+          "max": 13,
+          "ref": "6-13：达到帕金森病患者阈值 6"
+        }
+      ]
+    }
+  }
+}

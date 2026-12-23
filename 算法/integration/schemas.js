@@ -1,5 +1,1014 @@
 // 本文件由 tools/build-schemas-js.js 自动生成，请勿手改；修改 schemas/*.json 后重新生成。
 export const SCHEMAS = {
+  "adas_cog": {
+    "form_id": "adas_cog",
+    "name": "阿尔茨海默病评价量表—认知分表（ADAS-Cog，第 1 套，12 项）",
+    "version": 1,
+    "respondent_type": "clinician",
+    "source": "《6.ADAS-cog.pdf》p13-17：12 项，各项上限 10/5/5/5/5/8/12/5/5/5/5/5，合计 0-75【核算】；1-7 项现场施测，8-12 项观察者评定；无手册切点",
+    "note": "第 1、7 项为三次漏词/漏检数的平均数（mean 规则）；第 2 项按 17 件不正确数分 6 档；总分越高认知损害越重。",
+    "items": [
+      {
+        "item_id": "wrecall_1",
+        "text": "单词回忆 第 1 次：未能回忆出的单词数（0-10）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "wrecall_2",
+        "text": "单词回忆 第 2 次：未能回忆出的单词数（0-10）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "wrecall_3",
+        "text": "单词回忆 第 3 次：未能回忆出的单词数（0-10）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "naming_errors",
+        "text": "命名：12 物体 + 5 手指中命名不正确的件数（0-17）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "cmd_errors",
+        "text": "指令：不正确操作步骤数（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "construction_errors",
+        "text": "结构性练习：错误幅数（0-4；未作图/描图/部分/文字代替=5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "praxis_errors",
+        "text": "意向性练习：不正确步骤数（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "orientation_errors",
+        "text": "定向：错误题数（0-8）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "wrecog_1",
+        "text": "单词辨认 第 1 次：目标词答'否'的个数（0-12）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "wrecog_2",
+        "text": "单词辨认 第 2 次：目标词答'否'的个数（0-12）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "wrecog_3",
+        "text": "单词辨认 第 3 次：目标词答'否'的个数（0-12）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "instruction_recall",
+        "text": "回忆测验指令（依第 7 项提醒次数：0 无 / 1 忘记 1 次 / 2 提醒 2 次 / 3 提醒 3-4 次 / 4 提醒 5-6 次 / 5 ≥7 次）",
+        "type": "single",
+        "options": [
+          {
+            "label": "0",
+            "score": 0
+          },
+          {
+            "label": "1",
+            "score": 1
+          },
+          {
+            "label": "2",
+            "score": 2
+          },
+          {
+            "label": "3",
+            "score": 3
+          },
+          {
+            "label": "4",
+            "score": 4
+          },
+          {
+            "label": "5",
+            "score": 5
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "spoken_language",
+        "text": "口语能力（0 无 … 5 重度）",
+        "type": "single",
+        "options": [
+          {
+            "label": "0",
+            "score": 0
+          },
+          {
+            "label": "1",
+            "score": 1
+          },
+          {
+            "label": "2",
+            "score": 2
+          },
+          {
+            "label": "3",
+            "score": 3
+          },
+          {
+            "label": "4",
+            "score": 4
+          },
+          {
+            "label": "5",
+            "score": 5
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "word_finding",
+        "text": "找词困难（0 无 … 5 重度；不包括第 2 项命名表现）",
+        "type": "single",
+        "options": [
+          {
+            "label": "0",
+            "score": 0
+          },
+          {
+            "label": "1",
+            "score": 1
+          },
+          {
+            "label": "2",
+            "score": 2
+          },
+          {
+            "label": "3",
+            "score": 3
+          },
+          {
+            "label": "4",
+            "score": 4
+          },
+          {
+            "label": "5",
+            "score": 5
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "comprehension",
+        "text": "语言理解力（0 正常 … 5 重度）",
+        "type": "single",
+        "options": [
+          {
+            "label": "0",
+            "score": 0
+          },
+          {
+            "label": "1",
+            "score": 1
+          },
+          {
+            "label": "2",
+            "score": 2
+          },
+          {
+            "label": "3",
+            "score": 3
+          },
+          {
+            "label": "4",
+            "score": 4
+          },
+          {
+            "label": "5",
+            "score": 5
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "attention",
+        "text": "注意力（0 无 … 5 重度）",
+        "type": "single",
+        "options": [
+          {
+            "label": "0",
+            "score": 0
+          },
+          {
+            "label": "1",
+            "score": 1
+          },
+          {
+            "label": "2",
+            "score": 2
+          },
+          {
+            "label": "3",
+            "score": 3
+          },
+          {
+            "label": "4",
+            "score": 4
+          },
+          {
+            "label": "5",
+            "score": 5
+          }
+        ],
+        "required": true
+      }
+    ],
+    "scoring": {
+      "mode": "composite",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "mean_recall",
+          "type": "mean",
+          "inputs": [
+            "wrecall_1",
+            "wrecall_2",
+            "wrecall_3"
+          ]
+        },
+        {
+          "rule_id": "band_naming",
+          "type": "band",
+          "input": "naming_errors",
+          "bands": [
+            {
+              "max": 2,
+              "score": 0
+            },
+            {
+              "max": 5,
+              "score": 1
+            },
+            {
+              "max": 8,
+              "score": 2
+            },
+            {
+              "max": 11,
+              "score": 3
+            },
+            {
+              "max": 14,
+              "score": 4
+            },
+            {
+              "max": null,
+              "score": 5
+            }
+          ]
+        },
+        {
+          "rule_id": "mean_recog",
+          "type": "mean",
+          "inputs": [
+            "wrecog_1",
+            "wrecog_2",
+            "wrecog_3"
+          ]
+        },
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "mean_recall",
+            "band_naming",
+            "cmd_errors",
+            "construction_errors",
+            "praxis_errors",
+            "orientation_errors",
+            "mean_recog",
+            "instruction_recall",
+            "spoken_language",
+            "word_finding",
+            "comprehension",
+            "attention"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "ADAS-Cog 总分",
+          "rule_id": "total_sum",
+          "unit": "分",
+          "primary": true
+        }
+      ]
+    }
+  },
+  "avlt_h": {
+    "form_id": "avlt_h",
+    "name": "听觉词语学习测验（AVLT-H）",
+    "version": 1,
+    "respondent_type": "clinician",
+    "source": "《4.最新量表操作说明修订版》p3：每对 1 分；即刻/延迟每次满分 12；再认总分=24-错误数；节点（≤为异常）：50-59 岁 5 / 60-69 岁 4 / 70-79 岁 3；再认 20 / 19 / 18",
+    "note": "cutoff 以 20 分钟延迟回忆（n5）按年龄分层；再认节点 20/19/18 见 source（单一 cutoff 仅支持一个指标）。",
+    "items": [
+      {
+        "item_id": "n1",
+        "text": "N1 即刻回忆正确数（0-12）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "n2",
+        "text": "N2 即刻回忆正确数（0-12）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "n3",
+        "text": "N3 即刻回忆正确数（0-12）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "n4",
+        "text": "N4 5 分钟延迟回忆正确数（0-12）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "n5",
+        "text": "N5 20 分钟延迟回忆正确数（0-12）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "n7",
+        "text": "N7 再认正确数（24-错误数，0-24）",
+        "type": "number",
+        "score_mode": "value"
+      }
+    ],
+    "scoring": {
+      "mode": "composite",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "immediate_sum",
+          "type": "sum",
+          "inputs": [
+            "n1",
+            "n2",
+            "n3"
+          ]
+        },
+        {
+          "rule_id": "delay_20min",
+          "type": "sum",
+          "inputs": [
+            "n5"
+          ]
+        },
+        {
+          "rule_id": "recognition",
+          "type": "sum",
+          "inputs": [
+            "n7"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "delay_20min",
+          "label": "20 分钟延迟回忆",
+          "rule_id": "delay_20min",
+          "unit": "分",
+          "primary": true
+        },
+        {
+          "key": "immediate_sum",
+          "label": "即刻回忆 3 次合计",
+          "rule_id": "immediate_sum",
+          "unit": "分"
+        },
+        {
+          "key": "recognition",
+          "label": "再认正确数",
+          "rule_id": "recognition",
+          "unit": "分"
+        }
+      ],
+      "cutoff": {
+        "metric": "delay_20min",
+        "by": "age_years",
+        "bands": [
+          {
+            "min": 50,
+            "max": 59,
+            "label": "50-59 岁",
+            "node": 5,
+            "rule": "le"
+          },
+          {
+            "min": 60,
+            "max": 69,
+            "label": "60-69 岁",
+            "node": 4,
+            "rule": "le"
+          },
+          {
+            "min": 70,
+            "max": 79,
+            "label": "70-79 岁",
+            "node": 3,
+            "rule": "le"
+          }
+        ]
+      }
+    }
+  },
+  "bnt": {
+    "form_id": "bnt",
+    "name": "波士顿命名测验（BNT，30 项）",
+    "version": 1,
+    "respondent_type": "clinician",
+    "source": "《4.最新量表操作说明修订版》p3-4：20 秒内正确命名给分；节点（≤为异常）初中 19 / 高中 21 / 大学 22",
+    "note": "手册按教育程度（初中/高中/大学）给节点，本配置按教育年限近似：≤9 年→19、10-12 年→21、≥13 年→22（暂定）。条目 30 个为 SCD 册 p16-17 的 30 词。",
+    "items": [
+      {
+        "item_id": "b1",
+        "text": "命名：树",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b2",
+        "text": "命名：笔",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b3",
+        "text": "命名：剪刀",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b4",
+        "text": "命名：花",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b5",
+        "text": "命名：锯子",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b6",
+        "text": "命名：扫把",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b7",
+        "text": "命名：冬菇",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b8",
+        "text": "命名：衣架",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b9",
+        "text": "命名：轮椅",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b10",
+        "text": "命名：骆驼",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b11",
+        "text": "命名：羽毛球拍",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b12",
+        "text": "命名：蜗牛",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b13",
+        "text": "命名：海马",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b14",
+        "text": "命名：飞标",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b15",
+        "text": "命名：口琴",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b16",
+        "text": "命名：犀牛",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b17",
+        "text": "命名：冰屋",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b18",
+        "text": "命名：仙人掌",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b19",
+        "text": "命名：扶手电梯",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b20",
+        "text": "命名：竖琴",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b21",
+        "text": "命名：听诊器",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b22",
+        "text": "命名：金字塔",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b23",
+        "text": "命名：漏斗",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b24",
+        "text": "命名：手风琴",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b25",
+        "text": "命名：圆规",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b26",
+        "text": "命名：三脚架",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b27",
+        "text": "命名：钳",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b28",
+        "text": "命名：花棚",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b29",
+        "text": "命名：量角器",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "b30",
+        "text": "命名：算盘",
+        "type": "single",
+        "options": [
+          {
+            "label": "正确",
+            "score": 1
+          },
+          {
+            "label": "错误",
+            "score": 0
+          }
+        ],
+        "required": true
+      }
+    ],
+    "scoring": {
+      "mode": "sum",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "b1",
+            "b2",
+            "b3",
+            "b4",
+            "b5",
+            "b6",
+            "b7",
+            "b8",
+            "b9",
+            "b10",
+            "b11",
+            "b12",
+            "b13",
+            "b14",
+            "b15",
+            "b16",
+            "b17",
+            "b18",
+            "b19",
+            "b20",
+            "b21",
+            "b22",
+            "b23",
+            "b24",
+            "b25",
+            "b26",
+            "b27",
+            "b28",
+            "b29",
+            "b30"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "BNT 正确命名数",
+          "rule_id": "total_sum",
+          "unit": "个",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "total",
+        "by": "education_years",
+        "bands": [
+          {
+            "min": 0,
+            "max": 9,
+            "label": "初中（≤9 年）",
+            "node": 19,
+            "rule": "le"
+          },
+          {
+            "min": 10,
+            "max": 12,
+            "label": "高中（10-12 年）",
+            "node": 21,
+            "rule": "le"
+          },
+          {
+            "min": 13,
+            "max": null,
+            "label": "大学（≥13 年）",
+            "node": 22,
+            "rule": "le"
+          }
+        ]
+      }
+    }
+  },
   "cdr_rating": {
     "form_id": "cdr_rating",
     "name": "临床痴呆评定量表（CDR）· 医生评分卷",
@@ -1707,6 +2716,631 @@ export const SCHEMAS = {
       "metrics": []
     }
   },
+  "ecog": {
+    "form_id": "ecog",
+    "name": "日常认知量表（Ecog，12 条）",
+    "version": 1,
+    "respondent_type": "informant",
+    "source": "《4.最新量表操作说明修订版》p7-8：12 条 1-4 级、NA；均分 1-4；最佳划界分 2.30（识痴呆，敏感性 80%/特异性 81%）、2.83（痴呆 vs 正常，特异性 95%）、1.54（MCI vs 正常，特异性 62%）",
+    "note": "总分 = 所有项目得分相加 ÷ 完成项目数（NA 不计）；1-4 级，越高越差。",
+    "items": [
+      {
+        "item_id": "e1",
+        "text": "记得自己把东西放在哪里",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e2",
+        "text": "记得今天是几号或星期几",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e3",
+        "text": "能听懂口头的指令",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e4",
+        "text": "在与人交谈中能正确表达自己的想法",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e5",
+        "text": "能看着地图找到一个新地方",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e6",
+        "text": "到去过很多次的地方时，能认得路",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e7",
+        "text": "能预计天气的变化，并根据变化调整自己的计划",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e8",
+        "text": "对可能要发生的事情预先做好应对计划（未雨绸缪）",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e9",
+        "text": "保持工作和生活环境的整洁",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e10",
+        "text": "准确、有条不紊地记账而不出错",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e11",
+        "text": "能同时做两件事（比如一边看电视一边打毛线）",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      },
+      {
+        "item_id": "e12",
+        "text": "烧饭或工作的同时能说话",
+        "type": "single",
+        "options": [
+          {
+            "label": "1 比 10 年前好，或跟 10 年前差不多",
+            "score": 1
+          },
+          {
+            "label": "2 好像差一点，或偶尔差一点",
+            "score": 2
+          },
+          {
+            "label": "3 肯定差一点",
+            "score": 3
+          },
+          {
+            "label": "4 差多了，或明显减退",
+            "score": 4
+          }
+        ],
+        "allow_na": true,
+        "required": true
+      }
+    ],
+    "scoring": {
+      "mode": "composite",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "mean_score",
+          "type": "mean",
+          "inputs": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8",
+            "e9",
+            "e10",
+            "e11",
+            "e12"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "mean",
+          "label": "Ecog 均分",
+          "rule_id": "mean_score",
+          "unit": "分",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "mean",
+        "by": "total",
+        "bands": [
+          {
+            "min": 0,
+            "max": 1.53,
+            "ref": "<1.54：未达任何界值"
+          },
+          {
+            "min": 1.54,
+            "max": 2.29,
+            "ref": "1.54-2.29：达到 MCI 鉴别界值 1.54"
+          },
+          {
+            "min": 2.3,
+            "max": 2.82,
+            "ref": "2.30-2.82：达到痴呆识别界值 2.30"
+          },
+          {
+            "min": 2.83,
+            "max": 4,
+            "ref": "≥2.83：达到痴呆 vs 正常高特异界值"
+          }
+        ]
+      }
+    }
+  },
+  "ess": {
+    "form_id": "ess",
+    "name": "爱泼沃斯嗜睡量表（ESS）",
+    "version": 1,
+    "respondent_type": "self",
+    "source": "《4.最新量表操作说明修订版》p9：8 个场景 ×0-3，>6 提示日间瞌睡倾向 / >11 过度日间瞌睡 / >16 危险性日间瞌睡",
+    "items": [
+      {
+        "item_id": "e1",
+        "text": "坐着阅读书刊时",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 不会打瞌睡",
+            "score": 0
+          },
+          {
+            "label": "1 可能性很小",
+            "score": 1
+          },
+          {
+            "label": "2 中等可能",
+            "score": 2
+          },
+          {
+            "label": "3 很可能打瞌睡",
+            "score": 3
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "e2",
+        "text": "看电视时",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 不会打瞌睡",
+            "score": 0
+          },
+          {
+            "label": "1 可能性很小",
+            "score": 1
+          },
+          {
+            "label": "2 中等可能",
+            "score": 2
+          },
+          {
+            "label": "3 很可能打瞌睡",
+            "score": 3
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "e3",
+        "text": "在沉闷公共场所坐着不动时（如剧场、开会）",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 不会打瞌睡",
+            "score": 0
+          },
+          {
+            "label": "1 可能性很小",
+            "score": 1
+          },
+          {
+            "label": "2 中等可能",
+            "score": 2
+          },
+          {
+            "label": "3 很可能打瞌睡",
+            "score": 3
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "e4",
+        "text": "连续乘坐汽车 1 小时无间断",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 不会打瞌睡",
+            "score": 0
+          },
+          {
+            "label": "1 可能性很小",
+            "score": 1
+          },
+          {
+            "label": "2 中等可能",
+            "score": 2
+          },
+          {
+            "label": "3 很可能打瞌睡",
+            "score": 3
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "e5",
+        "text": "条件允许情况下，下午躺下休息时",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 不会打瞌睡",
+            "score": 0
+          },
+          {
+            "label": "1 可能性很小",
+            "score": 1
+          },
+          {
+            "label": "2 中等可能",
+            "score": 2
+          },
+          {
+            "label": "3 很可能打瞌睡",
+            "score": 3
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "e6",
+        "text": "坐着与人谈话时",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 不会打瞌睡",
+            "score": 0
+          },
+          {
+            "label": "1 可能性很小",
+            "score": 1
+          },
+          {
+            "label": "2 中等可能",
+            "score": 2
+          },
+          {
+            "label": "3 很可能打瞌睡",
+            "score": 3
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "e7",
+        "text": "未饮酒午餐后安静地坐着",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 不会打瞌睡",
+            "score": 0
+          },
+          {
+            "label": "1 可能性很小",
+            "score": 1
+          },
+          {
+            "label": "2 中等可能",
+            "score": 2
+          },
+          {
+            "label": "3 很可能打瞌睡",
+            "score": 3
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "e8",
+        "text": "遇到堵车，在停车的几分钟里",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 不会打瞌睡",
+            "score": 0
+          },
+          {
+            "label": "1 可能性很小",
+            "score": 1
+          },
+          {
+            "label": "2 中等可能",
+            "score": 2
+          },
+          {
+            "label": "3 很可能打瞌睡",
+            "score": 3
+          }
+        ],
+        "required": true
+      }
+    ],
+    "scoring": {
+      "mode": "sum",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "e1",
+            "e2",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e7",
+            "e8"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "ESS 总分",
+          "rule_id": "total_sum",
+          "unit": "分",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "total",
+        "by": "total",
+        "bands": [
+          {
+            "min": 0,
+            "max": 6,
+            "ref": "0-6：正常范围"
+          },
+          {
+            "min": 7,
+            "max": 11,
+            "ref": "7-11：提示日间瞌睡倾向（>6）"
+          },
+          {
+            "min": 12,
+            "max": 16,
+            "ref": "12-16：提示过度日间瞌睡（>11）"
+          },
+          {
+            "min": 17,
+            "max": 24,
+            "ref": "17-24：提示有危险性的日间瞌睡（>16）"
+          }
+        ]
+      }
+    }
+  },
   "faq": {
     "form_id": "faq",
     "name": "功能活动问卷（FAQ）",
@@ -2014,6 +3648,1724 @@ export const SCHEMAS = {
             "min": 9,
             "max": null,
             "ref": "≥9：提示 MCI（FAQ 界值）"
+          }
+        ]
+      }
+    }
+  },
+  "gds": {
+    "form_id": "gds",
+    "name": "老年抑郁量表（GDS-15）",
+    "version": 1,
+    "respondent_type": "self",
+    "source": "《4.最新量表操作说明修订版》p5：15 条，5 条反序（第 1/5/7/11/13 题答'否'得 1 分）；0-4 正常 / 5-8 轻度 / 9-11 中度 / 12-15 重度",
+    "note": "reverse=true 的条目：选项 是=1/否=0 经反向后答'否'得 1 分。",
+    "items": [
+      {
+        "item_id": "g1",
+        "text": "你对你的生活基本满意吗？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": true,
+        "required": true
+      },
+      {
+        "item_id": "g2",
+        "text": "你是否已经放弃了许多爱好与兴趣？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      },
+      {
+        "item_id": "g3",
+        "text": "你是否觉得生活空虚？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      },
+      {
+        "item_id": "g4",
+        "text": "你是否感到厌倦？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      },
+      {
+        "item_id": "g5",
+        "text": "你是否大部分时间精力充沛？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": true,
+        "required": true
+      },
+      {
+        "item_id": "g6",
+        "text": "你是否害怕会有不幸的事落到你头上？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      },
+      {
+        "item_id": "g7",
+        "text": "你是否大部分时间感到幸福？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": true,
+        "required": true
+      },
+      {
+        "item_id": "g8",
+        "text": "你是否经常感到孤立无援？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      },
+      {
+        "item_id": "g9",
+        "text": "你是否愿意呆在家里而不愿去室外做些新鲜事？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      },
+      {
+        "item_id": "g10",
+        "text": "你是否觉得记忆力比以前差？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      },
+      {
+        "item_id": "g11",
+        "text": "你觉得现在活着很开心吗？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": true,
+        "required": true
+      },
+      {
+        "item_id": "g12",
+        "text": "你是否觉得像现在这样活着毫无意义？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      },
+      {
+        "item_id": "g13",
+        "text": "你觉得生活充满活力吗？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": true,
+        "required": true
+      },
+      {
+        "item_id": "g14",
+        "text": "你是否觉得你的处境已毫无希望？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      },
+      {
+        "item_id": "g15",
+        "text": "你是否觉得大多数人比你强得多？",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "reverse": false,
+        "required": true
+      }
+    ],
+    "scoring": {
+      "mode": "sum",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "g1",
+            "g2",
+            "g3",
+            "g4",
+            "g5",
+            "g6",
+            "g7",
+            "g8",
+            "g9",
+            "g10",
+            "g11",
+            "g12",
+            "g13",
+            "g14",
+            "g15"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "GDS-15 总分",
+          "rule_id": "total_sum",
+          "unit": "分",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "total",
+        "by": "total",
+        "bands": [
+          {
+            "min": 0,
+            "max": 4,
+            "ref": "0-4：正常"
+          },
+          {
+            "min": 5,
+            "max": 8,
+            "ref": "5-8：轻度抑郁"
+          },
+          {
+            "min": 9,
+            "max": 11,
+            "ref": "9-11：中度抑郁"
+          },
+          {
+            "min": 12,
+            "max": 15,
+            "ref": "12-15：重度抑郁"
+          }
+        ]
+      }
+    }
+  },
+  "hama": {
+    "form_id": "hama",
+    "name": "汉密尔顿焦虑量表（HAMA-14）",
+    "version": 1,
+    "respondent_type": "clinician",
+    "source": "《4.最新量表操作说明修订版》p2：14 项，0-4 五级；≥29 可能严重焦虑 / ≥21 明显焦虑 / ≥14 肯定有焦虑 / ≥7 可能有焦虑 / <7 无焦虑",
+    "items": [
+      {
+        "item_id": "a1",
+        "text": "焦虑心境",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a2",
+        "text": "紧张",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a3",
+        "text": "害怕",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a4",
+        "text": "失眠",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a5",
+        "text": "认知功能",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a6",
+        "text": "抑郁心境",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a7",
+        "text": "躯体性焦虑（肌肉系统）",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a8",
+        "text": "躯体性焦虑（感觉系统）",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a9",
+        "text": "心血管系统症状",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a10",
+        "text": "呼吸系统症状",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a11",
+        "text": "胃肠道症状",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a12",
+        "text": "生殖泌尿系统症状",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a13",
+        "text": "植物神经系统症状",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "a14",
+        "text": "会谈时行为表现",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      }
+    ],
+    "scoring": {
+      "mode": "sum",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "a1",
+            "a2",
+            "a3",
+            "a4",
+            "a5",
+            "a6",
+            "a7",
+            "a8",
+            "a9",
+            "a10",
+            "a11",
+            "a12",
+            "a13",
+            "a14"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "HAMA-14 总分",
+          "rule_id": "total_sum",
+          "unit": "分",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "total",
+        "by": "total",
+        "bands": [
+          {
+            "min": 0,
+            "max": 6,
+            "ref": "0-6：无焦虑（<7）"
+          },
+          {
+            "min": 7,
+            "max": 13,
+            "ref": "7-13：可能有焦虑（≥7）"
+          },
+          {
+            "min": 14,
+            "max": 20,
+            "ref": "14-20：肯定有焦虑（≥14）"
+          },
+          {
+            "min": 21,
+            "max": 28,
+            "ref": "21-28：肯定有明显焦虑（≥21）"
+          },
+          {
+            "min": 29,
+            "max": 56,
+            "ref": "≥29：可能为严重焦虑"
+          }
+        ]
+      }
+    }
+  },
+  "hamd": {
+    "form_id": "hamd",
+    "name": "汉密尔顿抑郁量表（HAMD-17）",
+    "version": 1,
+    "respondent_type": "clinician",
+    "source": "《4.最新量表操作说明修订版》p1-2：17 项；多数 0-4 五级、少数 0-2 三级（0-2 项：4/5/6/12/13/14/16/17，满分 52）；<7 正常 / ≥7 可能有抑郁 / ≥17 肯定有抑郁 / ≥24 严重抑郁",
+    "note": "两名评定者联合检查、独立评分；评近 2 周。",
+    "items": [
+      {
+        "item_id": "h1",
+        "text": "忧郁情绪",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h2",
+        "text": "有罪感",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h3",
+        "text": "自杀",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h4",
+        "text": "入睡困难",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻中度",
+            "score": 1
+          },
+          {
+            "label": "2 重度",
+            "score": 2
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h5",
+        "text": "睡眠不深",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻中度",
+            "score": 1
+          },
+          {
+            "label": "2 重度",
+            "score": 2
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h6",
+        "text": "早醒",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻中度",
+            "score": 1
+          },
+          {
+            "label": "2 重度",
+            "score": 2
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h7",
+        "text": "工作和兴趣",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h8",
+        "text": "阻滞",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h9",
+        "text": "激越",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h10",
+        "text": "精神性焦虑",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h11",
+        "text": "躯体性焦虑",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h12",
+        "text": "胃肠道症状",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻中度",
+            "score": 1
+          },
+          {
+            "label": "2 重度",
+            "score": 2
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h13",
+        "text": "全身症状",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻中度",
+            "score": 1
+          },
+          {
+            "label": "2 重度",
+            "score": 2
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h14",
+        "text": "性症状",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻中度",
+            "score": 1
+          },
+          {
+            "label": "2 重度",
+            "score": 2
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h15",
+        "text": "疑病",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻度",
+            "score": 1
+          },
+          {
+            "label": "2 中度",
+            "score": 2
+          },
+          {
+            "label": "3 重度",
+            "score": 3
+          },
+          {
+            "label": "4 极重度",
+            "score": 4
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h16",
+        "text": "体重减轻",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻中度",
+            "score": 1
+          },
+          {
+            "label": "2 重度",
+            "score": 2
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h17",
+        "text": "自知力",
+        "type": "single",
+        "options": [
+          {
+            "label": "0 无",
+            "score": 0
+          },
+          {
+            "label": "1 轻中度",
+            "score": 1
+          },
+          {
+            "label": "2 重度",
+            "score": 2
+          }
+        ],
+        "required": true
+      }
+    ],
+    "scoring": {
+      "mode": "sum",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "h1",
+            "h2",
+            "h3",
+            "h4",
+            "h5",
+            "h6",
+            "h7",
+            "h8",
+            "h9",
+            "h10",
+            "h11",
+            "h12",
+            "h13",
+            "h14",
+            "h15",
+            "h16",
+            "h17"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "HAMD-17 总分",
+          "rule_id": "total_sum",
+          "unit": "分",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "total",
+        "by": "total",
+        "bands": [
+          {
+            "min": 0,
+            "max": 6,
+            "ref": "0-6：正常（<7）"
+          },
+          {
+            "min": 7,
+            "max": 16,
+            "ref": "7-16：可能有抑郁（≥7）"
+          },
+          {
+            "min": 17,
+            "max": 23,
+            "ref": "17-23：肯定有抑郁（≥17）"
+          },
+          {
+            "min": 24,
+            "max": 52,
+            "ref": "≥24：严重抑郁"
+          }
+        ]
+      }
+    }
+  },
+  "handedness": {
+    "form_id": "handedness",
+    "name": "爱丁堡利手量表",
+    "version": 1,
+    "respondent_type": "self",
+    "source": "《4.最新量表操作说明修订版》p2：结果 = 两侧差值（右-左）×5；<-40 左利手 / -40~+40 双利手 / >+40 右利手",
+    "note": "每个动作原始分：左手=-2，右手=+2，双手均可=0（即每项=右得分-左得分）；指数=10 项之和×5（edinburgh.index 插件）。",
+    "items": [
+      {
+        "item_id": "h1",
+        "text": "写字",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h2",
+        "text": "画画",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h3",
+        "text": "扔东西",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h4",
+        "text": "用剪子",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h5",
+        "text": "刷牙",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h6",
+        "text": "用刀子",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h7",
+        "text": "用勺子",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h8",
+        "text": "梳头",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h9",
+        "text": "划火柴",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "h10",
+        "text": "打开瓶盖",
+        "type": "single",
+        "options": [
+          {
+            "label": "左手",
+            "score": -2
+          },
+          {
+            "label": "右手",
+            "score": 2
+          },
+          {
+            "label": "双手均可",
+            "score": 0
+          }
+        ],
+        "required": true
+      }
+    ],
+    "scoring": {
+      "mode": "composite",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "index",
+          "type": "formula",
+          "fn": "edinburgh.index",
+          "inputs": [
+            "h1",
+            "h2",
+            "h3",
+            "h4",
+            "h5",
+            "h6",
+            "h7",
+            "h8",
+            "h9",
+            "h10"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "index",
+          "label": "利手指数",
+          "rule_id": "index",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "index",
+        "by": "total",
+        "bands": [
+          {
+            "min": -100,
+            "max": -41,
+            "ref": "< -40：左利手"
+          },
+          {
+            "min": -40,
+            "max": 40,
+            "ref": "-40 ~ +40：双利手"
+          },
+          {
+            "min": 41,
+            "max": 100,
+            "ref": "> +40：右利手"
+          }
+        ]
+      }
+    }
+  },
+  "logic_memory": {
+    "form_id": "logic_memory",
+    "name": "逻辑记忆测试（故事延时回忆）",
+    "version": 1,
+    "respondent_type": "clinician",
+    "source": "《1_AD临床前期SCD筛查量表》p21-22：只记录 30 分钟后延时回忆正确故事单元数，每单元 1 分，满分 25；≥16 年 ≤8 异常 / 8-15 年 ≤4 异常 / ≤7 年 ≤2 异常",
+    "items": [
+      {
+        "item_id": "lm_immediate",
+        "text": "即时回忆：正确故事单元数（0-25，仅记录不计分）",
+        "type": "number",
+        "scored": false
+      },
+      {
+        "item_id": "lm_delayed",
+        "text": "30 分钟后延时回忆：正确故事单元数（0-25）",
+        "type": "number",
+        "score_mode": "value"
+      }
+    ],
+    "scoring": {
+      "mode": "sum",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "lm_delayed"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "延时回忆得分",
+          "rule_id": "total_sum",
+          "unit": "分",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "total",
+        "by": "education_years",
+        "bands": [
+          {
+            "min": 0,
+            "max": 7,
+            "label": "≤7 年",
+            "node": 2,
+            "rule": "le"
+          },
+          {
+            "min": 8,
+            "max": 15,
+            "label": "8-15 年",
+            "node": 4,
+            "rule": "le"
+          },
+          {
+            "min": 16,
+            "max": null,
+            "label": "≥16 年",
+            "node": 8,
+            "rule": "le"
+          }
+        ]
+      }
+    }
+  },
+  "mes": {
+    "form_id": "mes",
+    "name": "记忆与执行功能量表（MES）",
+    "version": 1,
+    "respondent_type": "clinician",
+    "source": "《4.最新量表操作说明修订版》p5-6：7 题，满分 100（10×3+10+10+10+20+10+10）；界值 75 分（所有教育程度）",
+    "items": [
+      {
+        "item_id": "mes_1a",
+        "text": "第 1 题 三试学习句（第 1 遍，要点数 0-10）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "mes_1b",
+        "text": "第 1 题 三试学习句（第 2 遍，0-10）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "mes_1c",
+        "text": "第 1 题 三试学习句（第 3 遍，0-10）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "mes_2",
+        "text": "第 2 题 流畅性（厨房里有的东西，30 秒，0-10）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "mes_3",
+        "text": "第 3 题 扣指（矛盾刺激，满分 10，错一个扣 1 分）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "mes_4",
+        "text": "第 4 题 短延迟回忆（0-10）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "mes_5",
+        "text": "第 5 题 手指结构（5 小项，满分 20）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "mes_6",
+        "text": "第 6 题 扣指（敲-不敲，满分 10，错一个扣 1 分）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "mes_7",
+        "text": "第 7 题 长延迟回忆（0-10）",
+        "type": "number",
+        "score_mode": "value"
+      }
+    ],
+    "scoring": {
+      "mode": "sum",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "mes_1a",
+            "mes_1b",
+            "mes_1c",
+            "mes_2",
+            "mes_3",
+            "mes_4",
+            "mes_5",
+            "mes_6",
+            "mes_7"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "MES 总分",
+          "rule_id": "total_sum",
+          "unit": "分",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "total",
+        "by": "total",
+        "bands": [
+          {
+            "min": 0,
+            "max": 100,
+            "label": "所有教育程度",
+            "node": 75,
+            "rule": "le"
           }
         ]
       }
@@ -3031,6 +6383,385 @@ export const SCHEMAS = {
       }
     }
   },
+  "npi": {
+    "form_id": "npi",
+    "name": "神经精神量表（NPI，12 项）",
+    "version": 1,
+    "respondent_type": "informant",
+    "source": "《4.最新量表操作说明修订版》p7：频率 A(1-4) × 严重度 B(1-3) = 单项分；照料者苦恼 0-5；由知情者完成",
+    "note": "本配置用 频率 0-4 / 严重度 0-3 / 苦恼 0-5 的数值录入；单项分 = 频率×严重度（product），总分 0-144；苦恼总分 0-60 单独输出。",
+    "items": [
+      {
+        "item_id": "f1",
+        "text": "妄想：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s1",
+        "text": "妄想：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d1",
+        "text": "妄想：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f2",
+        "text": "幻觉：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s2",
+        "text": "幻觉：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d2",
+        "text": "幻觉：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f3",
+        "text": "激越/攻击性：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s3",
+        "text": "激越/攻击性：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d3",
+        "text": "激越/攻击性：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f4",
+        "text": "抑郁/心境恶劣：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s4",
+        "text": "抑郁/心境恶劣：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d4",
+        "text": "抑郁/心境恶劣：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f5",
+        "text": "焦虑：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s5",
+        "text": "焦虑：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d5",
+        "text": "焦虑：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f6",
+        "text": "情感高涨/欣快：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s6",
+        "text": "情感高涨/欣快：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d6",
+        "text": "情感高涨/欣快：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f7",
+        "text": "情感淡漠：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s7",
+        "text": "情感淡漠：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d7",
+        "text": "情感淡漠：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f8",
+        "text": "去抑制：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s8",
+        "text": "去抑制：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d8",
+        "text": "去抑制：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f9",
+        "text": "易激惹/不稳定：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s9",
+        "text": "易激惹/不稳定：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d9",
+        "text": "易激惹/不稳定：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f10",
+        "text": "异常运动行为：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s10",
+        "text": "异常运动行为：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d10",
+        "text": "异常运动行为：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f11",
+        "text": "睡眠/夜间行为：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s11",
+        "text": "睡眠/夜间行为：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d11",
+        "text": "睡眠/夜间行为：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "f12",
+        "text": "食欲和进食障碍：发生频率（0 无 / 1 偶尔 / 2 经常 / 3 频繁 / 4 十分频繁）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "s12",
+        "text": "食欲和进食障碍：严重度（0 无 / 1 轻 / 2 中 / 3 重）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "d12",
+        "text": "食欲和进食障碍：照料者苦恼程度（0-5）",
+        "type": "number",
+        "score_mode": "value"
+      }
+    ],
+    "scoring": {
+      "mode": "composite",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "prod_1",
+          "type": "product",
+          "inputs": [
+            "f1",
+            "s1"
+          ]
+        },
+        {
+          "rule_id": "prod_2",
+          "type": "product",
+          "inputs": [
+            "f2",
+            "s2"
+          ]
+        },
+        {
+          "rule_id": "prod_3",
+          "type": "product",
+          "inputs": [
+            "f3",
+            "s3"
+          ]
+        },
+        {
+          "rule_id": "prod_4",
+          "type": "product",
+          "inputs": [
+            "f4",
+            "s4"
+          ]
+        },
+        {
+          "rule_id": "prod_5",
+          "type": "product",
+          "inputs": [
+            "f5",
+            "s5"
+          ]
+        },
+        {
+          "rule_id": "prod_6",
+          "type": "product",
+          "inputs": [
+            "f6",
+            "s6"
+          ]
+        },
+        {
+          "rule_id": "prod_7",
+          "type": "product",
+          "inputs": [
+            "f7",
+            "s7"
+          ]
+        },
+        {
+          "rule_id": "prod_8",
+          "type": "product",
+          "inputs": [
+            "f8",
+            "s8"
+          ]
+        },
+        {
+          "rule_id": "prod_9",
+          "type": "product",
+          "inputs": [
+            "f9",
+            "s9"
+          ]
+        },
+        {
+          "rule_id": "prod_10",
+          "type": "product",
+          "inputs": [
+            "f10",
+            "s10"
+          ]
+        },
+        {
+          "rule_id": "prod_11",
+          "type": "product",
+          "inputs": [
+            "f11",
+            "s11"
+          ]
+        },
+        {
+          "rule_id": "prod_12",
+          "type": "product",
+          "inputs": [
+            "f12",
+            "s12"
+          ]
+        },
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "prod_1",
+            "prod_2",
+            "prod_3",
+            "prod_4",
+            "prod_5",
+            "prod_6",
+            "prod_7",
+            "prod_8",
+            "prod_9",
+            "prod_10",
+            "prod_11",
+            "prod_12"
+          ]
+        },
+        {
+          "rule_id": "distress_sum",
+          "type": "sum",
+          "inputs": [
+            "d1",
+            "d2",
+            "d3",
+            "d4",
+            "d5",
+            "d6",
+            "d7",
+            "d8",
+            "d9",
+            "d10",
+            "d11",
+            "d12"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "NPI 总分（A×B 之和）",
+          "rule_id": "total_sum",
+          "unit": "分",
+          "primary": true
+        },
+        {
+          "key": "distress",
+          "label": "照料者苦恼总分",
+          "rule_id": "distress_sum",
+          "unit": "分"
+        }
+      ]
+    }
+  },
   "psqi": {
     "form_id": "psqi",
     "name": "匹茨堡睡眠质量指数（PSQI）",
@@ -3639,6 +7370,278 @@ export const SCHEMAS = {
       }
     }
   },
+  "rbdsq": {
+    "form_id": "rbdsq",
+    "name": "快速眼动睡眠期行为障碍量表（RBDSQ）",
+    "version": 1,
+    "respondent_type": "self",
+    "source": "《4.最新量表操作说明修订版》p9：答'是'得 1 分，总分 13 分；普通人群诊断阈值 5，帕金森病患者阈值 6",
+    "items": [
+      {
+        "item_id": "r1",
+        "text": "我有时做很生动的梦",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r2",
+        "text": "我梦里常出现带攻击或暴力行为",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r3",
+        "text": "我睡着后所做的动作大部分与我的梦境一致",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r4",
+        "text": "我知道睡着时我的手或脚会动",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r5",
+        "text": "我睡着时曾发生或几乎要发生自己受伤或伤及床伴的事",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r6_1",
+        "text": "睡眠中：说梦话、大声哭喊、咒骂、大笑",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r6_2",
+        "text": "睡眠中：突发肢体大动作，如'打斗'",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r6_3",
+        "text": "睡眠中：没必要的复杂动作，如挥手、敬礼、拍蚊子、手伸出床外",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r6_4",
+        "text": "睡眠中：东西掉下床，如床头灯、书本、眼镜等",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r7",
+        "text": "我曾被睡觉后做出的动作惊醒",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r8",
+        "text": "醒后梦的大部分内容我记得很清楚",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r9",
+        "text": "我的睡眠常受上述情况影响",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      },
+      {
+        "item_id": "r10",
+        "text": "我曾患或正患神经系统疾病（如脑卒中、脑外伤后帕金森综合征、不安腿综合征、发作性睡病、抑郁、癫痫、脑炎等）",
+        "type": "single",
+        "options": [
+          {
+            "label": "是",
+            "score": 1
+          },
+          {
+            "label": "否",
+            "score": 0
+          }
+        ],
+        "required": true
+      }
+    ],
+    "scoring": {
+      "mode": "sum",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6_1",
+            "r6_2",
+            "r6_3",
+            "r6_4",
+            "r7",
+            "r8",
+            "r9",
+            "r10"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "RBDSQ 总分",
+          "rule_id": "total_sum",
+          "unit": "分",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "total",
+        "by": "total",
+        "bands": [
+          {
+            "min": 0,
+            "max": 4,
+            "ref": "0-4：未达阈值（普通人群阈值 5）"
+          },
+          {
+            "min": 5,
+            "max": 5,
+            "ref": "5：达到普通人群阈值 5"
+          },
+          {
+            "min": 6,
+            "max": 13,
+            "ref": "6-13：达到帕金森病患者阈值 6"
+          }
+        ]
+      }
+    }
+  },
   "scd_q9": {
     "form_id": "scd_q9",
     "name": "主观认知下降自评表（SCD-Q9）",
@@ -3832,6 +7835,140 @@ export const SCHEMAS = {
           "primary": true
         }
       ]
+    }
+  },
+  "stt": {
+    "form_id": "stt",
+    "name": "形状连线测验（STT-A / STT-B）",
+    "version": 1,
+    "respondent_type": "clinician",
+    "source": "《4.最新量表操作说明修订版》p4-5：记录总耗时（秒），练习不计分；节点（≥为异常）：A 50-59 岁 70 / 60-69 岁 80 / 70-79 岁 100 秒；B 180 / 200 / 240 秒",
+    "note": "本配置只输出 A/B 耗时指标；按年龄节点的判定需按年龄分档（当前引擎 cutoff 仅支持单一指标，故不配置 cutoff，节点见 source）",
+    "items": [
+      {
+        "item_id": "stt_a_practice",
+        "text": "STT-A 练习题耗时（秒，不计分）",
+        "type": "number",
+        "scored": false
+      },
+      {
+        "item_id": "stt_a_time",
+        "text": "STT-A 测验题耗时（秒）",
+        "type": "number",
+        "score_mode": "value"
+      },
+      {
+        "item_id": "stt_b_practice",
+        "text": "STT-B 练习题耗时（秒，不计分）",
+        "type": "number",
+        "scored": false
+      },
+      {
+        "item_id": "stt_b_time",
+        "text": "STT-B 测验题耗时（秒）",
+        "type": "number",
+        "score_mode": "value"
+      }
+    ],
+    "scoring": {
+      "mode": "composite",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "a_time",
+          "type": "sum",
+          "inputs": [
+            "stt_a_time"
+          ]
+        },
+        {
+          "rule_id": "b_time",
+          "type": "sum",
+          "inputs": [
+            "stt_b_time"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "stt_a",
+          "label": "STT-A 耗时",
+          "rule_id": "a_time",
+          "unit": "秒",
+          "primary": true
+        },
+        {
+          "key": "stt_b",
+          "label": "STT-B 耗时",
+          "rule_id": "b_time",
+          "unit": "秒"
+        }
+      ]
+    }
+  },
+  "vft": {
+    "form_id": "vft",
+    "name": "词语流畅性测验（VFT，1 分钟动物命名）",
+    "version": 1,
+    "respondent_type": "clinician",
+    "source": "《4.最新量表操作说明修订版》p3：1 分钟内说动物名称；节点（≤为异常）初中 12 / 高中 13 / 大学 14",
+    "note": "手册按教育程度（初中/高中/大学）给节点；本配置按教育年限近似：≤9 年→初中 12、10-12 年→高中 13、≥13 年→大学 14（该映射为暂定，待组长确认）",
+    "items": [
+      {
+        "item_id": "vft_animals",
+        "text": "1 分钟内正确说出的动物名称个数",
+        "type": "number",
+        "score_mode": "value"
+      }
+    ],
+    "scoring": {
+      "mode": "sum",
+      "version": 1,
+      "rules": [
+        {
+          "rule_id": "total_sum",
+          "type": "sum",
+          "inputs": [
+            "vft_animals"
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "key": "total",
+          "label": "VFT 动物个数",
+          "rule_id": "total_sum",
+          "unit": "个",
+          "primary": true
+        }
+      ],
+      "cutoff": {
+        "metric": "total",
+        "by": "education_years",
+        "bands": [
+          {
+            "min": 0,
+            "max": 9,
+            "label": "初中（≤9 年）",
+            "node": 12,
+            "rule": "le"
+          },
+          {
+            "min": 10,
+            "max": 12,
+            "label": "高中（10-12 年）",
+            "node": 13,
+            "rule": "le"
+          },
+          {
+            "min": 13,
+            "max": null,
+            "label": "大学（≥13 年）",
+            "node": 14,
+            "rule": "le"
+          }
+        ]
+      }
     }
   }
 };

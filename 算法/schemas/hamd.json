@@ -1,0 +1,486 @@
+{
+  "form_id": "hamd",
+  "name": "汉密尔顿抑郁量表（HAMD-17）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《4.最新量表操作说明修订版》p1-2：17 项；多数 0-4 五级、少数 0-2 三级（0-2 项：4/5/6/12/13/14/16/17，满分 52）；<7 正常 / ≥7 可能有抑郁 / ≥17 肯定有抑郁 / ≥24 严重抑郁",
+  "note": "两名评定者联合检查、独立评分；评近 2 周。",
+  "items": [
+    {
+      "item_id": "h1",
+      "text": "忧郁情绪",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h2",
+      "text": "有罪感",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h3",
+      "text": "自杀",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h4",
+      "text": "入睡困难",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻中度",
+          "score": 1
+        },
+        {
+          "label": "2 重度",
+          "score": 2
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h5",
+      "text": "睡眠不深",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻中度",
+          "score": 1
+        },
+        {
+          "label": "2 重度",
+          "score": 2
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h6",
+      "text": "早醒",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻中度",
+          "score": 1
+        },
+        {
+          "label": "2 重度",
+          "score": 2
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h7",
+      "text": "工作和兴趣",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h8",
+      "text": "阻滞",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h9",
+      "text": "激越",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h10",
+      "text": "精神性焦虑",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h11",
+      "text": "躯体性焦虑",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h12",
+      "text": "胃肠道症状",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻中度",
+          "score": 1
+        },
+        {
+          "label": "2 重度",
+          "score": 2
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h13",
+      "text": "全身症状",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻中度",
+          "score": 1
+        },
+        {
+          "label": "2 重度",
+          "score": 2
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h14",
+      "text": "性症状",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻中度",
+          "score": 1
+        },
+        {
+          "label": "2 重度",
+          "score": 2
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h15",
+      "text": "疑病",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻度",
+          "score": 1
+        },
+        {
+          "label": "2 中度",
+          "score": 2
+        },
+        {
+          "label": "3 重度",
+          "score": 3
+        },
+        {
+          "label": "4 极重度",
+          "score": 4
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h16",
+      "text": "体重减轻",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻中度",
+          "score": 1
+        },
+        {
+          "label": "2 重度",
+          "score": 2
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "h17",
+      "text": "自知力",
+      "type": "single",
+      "options": [
+        {
+          "label": "0 无",
+          "score": 0
+        },
+        {
+          "label": "1 轻中度",
+          "score": 1
+        },
+        {
+          "label": "2 重度",
+          "score": 2
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "h7",
+          "h8",
+          "h9",
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "HAMD-17 总分",
+        "rule_id": "total_sum",
+        "unit": "分",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "total",
+      "bands": [
+        {
+          "min": 0,
+          "max": 6,
+          "ref": "0-6：正常（<7）"
+        },
+        {
+          "min": 7,
+          "max": 16,
+          "ref": "7-16：可能有抑郁（≥7）"
+        },
+        {
+          "min": 17,
+          "max": 23,
+          "ref": "17-23：肯定有抑郁（≥17）"
+        },
+        {
+          "min": 24,
+          "max": 52,
+          "ref": "≥24：严重抑郁"
+        }
+      ]
+    }
+  }
+}

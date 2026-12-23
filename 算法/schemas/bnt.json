@@ -1,0 +1,568 @@
+{
+  "form_id": "bnt",
+  "name": "波士顿命名测验（BNT，30 项）",
+  "version": 1,
+  "respondent_type": "clinician",
+  "source": "《4.最新量表操作说明修订版》p3-4：20 秒内正确命名给分；节点（≤为异常）初中 19 / 高中 21 / 大学 22",
+  "note": "手册按教育程度（初中/高中/大学）给节点，本配置按教育年限近似：≤9 年→19、10-12 年→21、≥13 年→22（暂定）。条目 30 个为 SCD 册 p16-17 的 30 词。",
+  "items": [
+    {
+      "item_id": "b1",
+      "text": "命名：树",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b2",
+      "text": "命名：笔",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b3",
+      "text": "命名：剪刀",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b4",
+      "text": "命名：花",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b5",
+      "text": "命名：锯子",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b6",
+      "text": "命名：扫把",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b7",
+      "text": "命名：冬菇",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b8",
+      "text": "命名：衣架",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b9",
+      "text": "命名：轮椅",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b10",
+      "text": "命名：骆驼",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b11",
+      "text": "命名：羽毛球拍",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b12",
+      "text": "命名：蜗牛",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b13",
+      "text": "命名：海马",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b14",
+      "text": "命名：飞标",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b15",
+      "text": "命名：口琴",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b16",
+      "text": "命名：犀牛",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b17",
+      "text": "命名：冰屋",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b18",
+      "text": "命名：仙人掌",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b19",
+      "text": "命名：扶手电梯",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b20",
+      "text": "命名：竖琴",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b21",
+      "text": "命名：听诊器",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b22",
+      "text": "命名：金字塔",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b23",
+      "text": "命名：漏斗",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b24",
+      "text": "命名：手风琴",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b25",
+      "text": "命名：圆规",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b26",
+      "text": "命名：三脚架",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b27",
+      "text": "命名：钳",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b28",
+      "text": "命名：花棚",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b29",
+      "text": "命名：量角器",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    },
+    {
+      "item_id": "b30",
+      "text": "命名：算盘",
+      "type": "single",
+      "options": [
+        {
+          "label": "正确",
+          "score": 1
+        },
+        {
+          "label": "错误",
+          "score": 0
+        }
+      ],
+      "required": true
+    }
+  ],
+  "scoring": {
+    "mode": "sum",
+    "version": 1,
+    "rules": [
+      {
+        "rule_id": "total_sum",
+        "type": "sum",
+        "inputs": [
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "key": "total",
+        "label": "BNT 正确命名数",
+        "rule_id": "total_sum",
+        "unit": "个",
+        "primary": true
+      }
+    ],
+    "cutoff": {
+      "metric": "total",
+      "by": "education_years",
+      "bands": [
+        {
+          "min": 0,
+          "max": 9,
+          "label": "初中（≤9 年）",
+          "node": 19,
+          "rule": "le"
+        },
+        {
+          "min": 10,
+          "max": 12,
+          "label": "高中（10-12 年）",
+          "node": 21,
+          "rule": "le"
+        },
+        {
+          "min": 13,
+          "max": null,
+          "label": "大学（≥13 年）",
+          "node": 22,
+          "rule": "le"
+        }
+      ]
+    }
+  }
+}

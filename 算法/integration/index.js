@@ -84,3 +84,32 @@ export function toScoreRow(score, subjectUuid) {
     computed_at: score.computed_at
   };
 }
+
+// 后端 MySQL score 表映射（对接后端 Score 模型：v0.2 原有字段 + v0.3 增量）
+// 对应《后端/Score.java》与《后端/init_database.sql》的 score 表。
+export function toBackendScore(score) {
+  const metrics = score.metrics || [];
+  const primary = metrics.find(function (m) { return m.primary; }) || metrics[0] || null;
+  return {
+    // —— v0.2 原有字段（后端 Score 模型 / MySQL score 表）——
+    uuid: score.score_uuid,
+    responseUuid: score.response_uuid || null,
+    totalScore: primary && primary.value !== null && primary.value !== undefined ? primary.value : null,
+    resultLevel: score.grade && score.grade.text ? score.grade.text : null,
+    itemScores: JSON.stringify(score.detail || []),
+    scoringVersion: String(score.scoring_version),
+    calculateTime: score.computed_at || null,
+    // —— v0.3 增量（后端 score 表升级后落库）——
+    caseKey: score.case_key || null,
+    formId: score.form_id,
+    formVersion: score.form_version,
+    metricsJson: JSON.stringify(score.metrics || []),
+    gradeJson: JSON.stringify(score.grade || null),
+    detailJson: JSON.stringify(score.detail || []),
+    naCount: score.na_count || 0,
+    skippedCount: score.skipped_count || 0,
+    evaluableCount: score.evaluable_count || 0
+  };
+}
+
+export { historyKey, appendScore, scoresOf, latestScore, needsRescore, versionTrail, rescoreResponse } from "./history.js";
