@@ -10,6 +10,8 @@
     node tools/e2e-demo.js       # 端到端：建档 -> 录入 -> 计分 -> SQLite -> 回读
     node tools/make-examples.js  # 重生成六表计分结果样例 examples/
     node tools/build-schemas-js.js   # 改 schemas/*.json 后重新内联 integration/schemas.js
+    node tools/check-frontend-sync.js  # 前端 lib/scoring 与算法侧一致性校验（npm run sync:check）
+    node integration/server.js      # 启动 HTTP 计分服务（端口 3001，供后端 ScoringClient 调用）
 
 ## 2. 目录结构（简）
 
@@ -22,7 +24,7 @@
         education.js      教育年限 -> 教育程度（文盲/小学/中学/大学）映射
         uuid.js           跨环境 uuid（globalThis.crypto + 降级）
       schemas/          23 份量表配置（一期 8 + 二期 15）
-      integration/      给前端/后端用的接入层
+      integration/      给前端/后端用的接入层（含 server.js HTTP 计分服务）
         index.js          createScoring（listForms/getSchema/checkResponse/score/scoreCase/validateAll）
                           + toScoreRow（本地 SQLite v0.3）+ toBackendScore（后端 score 表映射）
         schemas.js        配置内联产物（build-schemas-js.js 生成，勿手改）
@@ -52,6 +54,8 @@
 | 10-二期量表接入清单.md | 二期 15 表清单、引擎扩展原语、暂定口径 |
 | 11-最终冻结与质量说明.md | 第 5-8 周完成对照、35 组测试、冻结政策 |
 | 12-代码结构说明.md | 算法目录代码结构、模块职责、数据流与扩展指引 |
+| 13-二期口径确认单.md | 二期 4 项暂定口径确认表（待组长/测试签） |
+| 14-一期六表核对清单对齐报告.md | 一期六表与 AD量表核对清单逐条对齐结论 |
 
 ## 4. 本期新增（12/23）
 

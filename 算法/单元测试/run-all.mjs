@@ -14,8 +14,8 @@ const rows = [];
 for (const f of files) {
   const r = spawnSync(process.execPath, [join(here, f)], { encoding: "utf8" });
   const out = (r.stdout || "") + "\n" + (r.stderr || "");
-  const p = Number((out.match(/ℹ pass (\d+)/) || [])[1] || 0);
-  const fl = Number((out.match(/ℹ fail (\d+)/) || [])[1] || 0);
+  const p = Number((out.match(/^(?:ℹ|#)\s*pass\s+(\d+)/m) || [])[1] || 0);
+  const fl = Number((out.match(/^(?:ℹ|#)\s*fail\s+(\d+)/m) || [])[1] || 0);
   totalPass += p;
   totalFail += fl;
   rows.push({ file: f, pass: p, fail: fl, exit: r.status });

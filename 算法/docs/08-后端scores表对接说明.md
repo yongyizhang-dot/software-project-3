@@ -50,3 +50,11 @@
 
 - node 单元测试/backend-mapping.test.js：验证 toBackendScore 输出 v0.2 七字段 + v0.3 增量、CDR 三卷 responseUuid 取评分卷、metrics 两条指标；
 - 六表样例见 examples/*.json 与 docs/09。
+
+
+## 7. 算法侧 HTTP 计分服务（2026-12-30 补充）
+
+- 新增 ¤算法/integration/server.js¤（ESM，端口 3001，¤PORT¤ 可覆盖）：GET /api/forms、GET /api/forms/:formId、POST /api/score（{formId,response,subject}）、POST /api/score-case（{formId,responses,subject}）、GET /api/health；返回 ¤toScoreRow(score, subject.uuid)¤（本地 SQLite v0.3 行）。
+- 与后端 ¤ScoringClient¤ 的 4 个调用一一对应；启动：¤cd 算法 && node integration/server.js¤（后端注释里写的启动方式）。
+- 后端 ¤后端/scoring-service/server.js¤ 里的 ¤require('../integration/index.js')¤ 指向不存在的 ¤后端/integration¤（问题清单 后端#3）——可直接改用 算法/integration/server.js，或把该 require 改为 ¤../../算法/integration/index.js¤（注意 算法 为 ESM，CommonJS 需 Node 22.12+ 的 require(esm) 或改 dynamic import）。
+- 冒烟结果：23 forms；SCD 6.5；CDR global=1 / sb=5；空答卷 400 Validation failed。

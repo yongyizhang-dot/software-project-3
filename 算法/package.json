@@ -11,7 +11,9 @@
     "e2e": "node tools/e2e-demo.js",
     "examples": "node tools/make-examples.js",
     "build:schemas": "node tools/build-schemas-js.js",
-    "build:phase2": "node tools/build-phase2-schemas.js"
+    "build:phase2": "node tools/build-phase2-schemas.js",
+    "sync:check": "node tools/check-frontend-sync.js",
+    "server": "node integration/server.js"
   },
   "engines": {
     "node": ">=18"
